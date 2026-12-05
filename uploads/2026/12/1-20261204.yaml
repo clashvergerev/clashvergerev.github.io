@@ -1,0 +1,3579 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: true
+dns:
+  enable: true
+  listen: 127.0.0.1:1053
+  ipv6: true
+  prefer-h3: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter-mode: blacklist
+  fake-ip-filter:
+    - localhost
+    - +.localhost
+    - +.lan
+    - +.local
+    - +.home.arpa
+  use-hosts: true
+  use-system-hosts: true
+  respect-rules: true
+  default-nameserver:
+    - https://223.5.5.5/dns-query#DIRECT
+    - https://223.6.6.6/dns-query#DIRECT
+  proxy-server-nameserver:
+    - https://223.5.5.5/dns-query#DIRECT
+    - https://223.6.6.6/dns-query#DIRECT
+  direct-nameserver:
+    - https://223.5.5.5/dns-query#DIRECT
+    - https://doh.pub/dns-query#DIRECT
+  direct-nameserver-follow-policy: false
+  nameserver-policy:
+    geosite:cn:
+      - https://223.5.5.5/dns-query#DIRECT
+      - https://doh.pub/dns-query#DIRECT
+  nameserver:
+    - https://1.1.1.1/dns-query
+    - https://1.0.0.1/dns-query
+proxies:
+  - type: vless
+    name: 阿拉伯(mibei77.com 米贝节点分享)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: 阿拉伯(mibei77.com 米贝节点分享) (2)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: 爱尔兰(mibei77.com 米贝节点分享)
+    server: 83.141.73.90
+    port: 443
+    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: e293c7t.us6.h1clayd.click
+    sni: e293c7t.us6.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+      short-id: 449f801b009f33f4
+  - type: vless
+    name: 爱尔兰(mibei77.com 米贝节点分享) (2)
+    server: 83.141.92.168
+    port: 443
+    uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: sladovna.russianpiwo.fun
+    sni: sladovna.russianpiwo.fun
+    skip-cert-verify: false
+    reality-opts:
+      public-key: kpQWnVk3fEJXfPGFsMerUoPV_ZqUJUJFRnF1FvKyhRY
+      short-id: 7a7d19880a9ee786
+  - type: vless
+    name: 爱尔兰(mibei77.com 米贝节点分享) (3)
+    server: 83.141.95.172
+    port: 443
+    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: da5d47t.ch5.h1clayd.click
+    sni: da5d47t.ch5.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: kAfKLqqj_z-eC7IuDGnXxwnWTtYoGlgOEjuC7efcCnA
+      short-id: 72e12fcf01e0bd79
+  - type: vless
+    name: 爱尔兰(mibei77.com 米贝节点分享) (4)
+    server: data6.inboxlv.app
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data6.inboxlv.app
+    sni: data6.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: 爱尔兰(mibei77.com 米贝节点分享) (5)
+    server: data3.inboxlv.app
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data3.inboxlv.app
+    sni: data3.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: 爱尔兰(mibei77.com 米贝节点分享) (6)
+    server: 172.67.67.89
+    port: 2083
+    uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+    udp: true
+    tls: true
+    servername: edge.yzkvm.top
+    sni: edge.yzkvm.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: edge.yzkvm.top
+  - type: vless
+    name: 爱尔兰(mibei77.com 米贝节点分享) (7)
+    server: 172.67.74.177
+    port: 2083
+    uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+    udp: true
+    tls: true
+    servername: edge.yzkvm.top
+    sni: edge.yzkvm.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: edge.yzkvm.top
+  - type: vless
+    name: 奥地利(mibei77.com 米贝节点分享)
+    server: 62.83.11.210
+    port: 443
+    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+    udp: true
+    tls: true
+    servername: v1n4.11676767.xyz
+    sni: v1n4.11676767.xyz
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /pdf/out.html
+      headers:
+        Host: v1n4.11676767.xyz
+  - type: vless
+    name: 南非(mibei77.com 米贝节点分享)
+    server: 83.141.70.167
+    port: 443
+    uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: ch.primarymaster.online
+    sni: ch.primarymaster.online
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
+      short-id: 8b8dd8a1c0c468d3
+  - type: vless
+    name: 南非(mibei77.com 米贝节点分享) (2)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: 尼日尔(mibei77.com 米贝节点分享)
+    server: 196.196.148.247
+    port: 443
+    uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+    udp: true
+    tls: true
+    servername: 6bab49t.pl4.h1clayd.click
+    sni: 6bab49t.pl4.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
+      short-id: 3fa7061ba75a8305
+  - type: vless
+    name: 瑞典(mibei77.com 米贝节点分享)
+    server: 6d0d3ct.se1.h1clayd.click
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    udp: true
+    tls: true
+    servername: 6d0d3ct.se1.h1clayd.click
+    sni: 6d0d3ct.se1.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+  - type: vless
+    name: 塞浦路斯(mibei77.com 米贝节点分享)
+    server: 45.92.143.2
+    port: 443
+    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: f309e0t.fi24.h1clayd.shop
+    sni: f309e0t.fi24.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU
+      short-id: 6fddab1e1e358290
+  - type: vless
+    name: 塞浦路斯(mibei77.com 米贝节点分享) (2)
+    server: 45.92.143.2
+    port: 443
+    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: f309e0t.fi24.h1clayd.shop
+    sni: f309e0t.fi24.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU
+      short-id: 6fddab1e1e358290
+  - type: vless
+    name: 塞浦路斯(mibei77.com 米贝节点分享) (3)
+    server: 45.92.143.1
+    port: 443
+    uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+    udp: true
+    tls: true
+    servername: 6ff5f9t.fi7.h1clayd.click
+    sni: 6ff5f9t.fi7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
+      short-id: 057e3af4c6596d4b
+  - type: vless
+    name: 西班牙(mibei77.com 米贝节点分享)
+    server: 196.196.149.18
+    port: 443
+    uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 4935e4t.de25.h1clayd.click
+    sni: 4935e4t.de25.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+      short-id: 6976d670818644cc
+  - type: vless
+    name: 西班牙(mibei77.com 米贝节点分享) (2)
+    server: 196.242.3.9
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: c12d96t.es7.h1clayd.click
+    sni: c12d96t.es7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
+      short-id: 81aa48dc17a132ee
+  - type: vless
+    name: 西班牙(mibei77.com 米贝节点分享) (3)
+    server: 196.196.148.85
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 5d0319t.nl7.h1clayd.click
+    sni: 5d0319t.nl7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
+  - type: vless
+    name: 西班牙(mibei77.com 米贝节点分享) (4)
+    server: 196.196.148.85
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 5d0319t.nl7.h1clayd.click
+    sni: 5d0319t.nl7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
+  - type: vless
+    name: 西班牙(mibei77.com 米贝节点分享) (5)
+    server: 196.196.148.85
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 5d0319t.nl7.h1clayd.click
+    sni: 5d0319t.nl7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
+  - type: vless
+    name: 伊朗(mibei77.com 米贝节点分享)
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
+  - type: vless
+    name: 伊朗(mibei77.com 米贝节点分享) (2)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: 伊朗(mibei77.com 米贝节点分享) (3)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: safari
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: 伊朗(mibei77.com 米贝节点分享) (4)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: edge
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: ss
+    name: 意大利(mibei77.com 米贝节点分享)
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(mibei77.com 米贝节点分享) (2)
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(mibei77.com 米贝节点分享) (3)
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(mibei77.com 米贝节点分享) (4)
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(mibei77.com 米贝节点分享) (5)
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(mibei77.com 米贝节点分享) (6)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(mibei77.com 米贝节点分享) (7)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: 意大利(mibei77.com 米贝节点分享) (8)
+    server: 43.170.8.95
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    sni: jp3.yohototo.top
+    skip-cert-verify: false
+    client-fingerprint: unsafe
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - type: vless
+    name: 意大利(mibei77.com 米贝节点分享) (9)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: 印度尼西亚(mibei77.com 米贝节点分享)
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
+  - type: vless
+    name: 印尼(mibei77.com 米贝节点分享)
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
+  - type: vless
+    name: AE阿拉伯(mibei77.com 米贝节点分享)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: AE阿拉伯(mibei77.com 米贝节点分享) (2)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: random
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: AE阿拉伯(mibei77.com 米贝节点分享) (3)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: edge
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: AE阿拉伯(mibei77.com 米贝节点分享) (4)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: safari
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: AE阿拉伯(mibei77.com 米贝节点分享) (5)
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
+  - type: vless
+    name: AE阿拉伯(mibei77.com 米贝节点分享) (6)
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
+  - type: vless
+    name: AE阿拉伯(mibei77.com 米贝节点分享) (7)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: edge
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: CA加拿大(mibei77.com 米贝节点分享)
+    server: 172.64.149.88
+    port: 443
+    uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
+    udp: true
+    tls: true
+    servername: top-e4s.pages.dev
+    sni: top-e4s.pages.dev
+    skip-cert-verify: false
+    client-fingerprint: unsafe
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: top-e4s.pages.dev
+  - type: vless
+    name: CA加拿大(mibei77.com 米贝节点分享) (2)
+    server: 172.64.152.19
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    sni: jp3.yohototo.top
+    skip-cert-verify: false
+    client-fingerprint: unsafe
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - type: vless
+    name: CA加拿大(mibei77.com 米贝节点分享) (3)
+    server: 172.67.67.89
+    port: 443
+    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+    udp: true
+    tls: true
+    servername: v1n4.11676767.xyz
+    sni: v1n4.11676767.xyz
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /pdf/out.html
+      headers:
+        Host: v1n4.11676767.xyz
+  - type: vless
+    name: CA加拿大(mibei77.com 米贝节点分享) (4)
+    server: 147.182.158.54
+    port: 2083
+    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+    udp: true
+    tls: true
+    servername: v1n4.11676767.xyz
+    sni: v1n4.11676767.xyz
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /pdf/out.html
+      headers:
+        Host: v1n4.11676767.xyz
+  - type: vless
+    name: DE德国(mibei77.com 米贝节点分享)
+    server: 31.76.127.59
+    port: 443
+    uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+    udp: true
+    tls: true
+    servername: v9-eim.pages.dev
+    sni: v9-eim.pages.dev
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /
+  - type: vless
+    name: DE德国(mibei77.com 米贝节点分享) (2)
+    server: 104.18.42.98
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    sni: jp3.yohototo.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - type: vless
+    name: DE德国(mibei77.com 米贝节点分享) (3)
+    server: 153.56.231.182
+    port: 443
+    uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+    udp: true
+    tls: true
+    servername: 21fe89t.de35.h1clayd.shop
+    sni: 21fe89t.de35.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
+      short-id: e8ad90b7cad2ed75
+  - type: vless
+    name: DE德国(mibei77.com 米贝节点分享) (4)
+    server: 185.134.203.106
+    port: 443
+    uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 1.3.3.7
+    sni: 1.3.3.7
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+      short-id: db04ce8bdb8900f1
+  - type: vless
+    name: DE德国(mibei77.com 米贝节点分享) (5)
+    server: 21fe89t.de35.h1clayd.shop
+    port: 443
+    uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+    udp: true
+    tls: true
+    servername: 21fe89t.de35.h1clayd.shop
+    sni: 21fe89t.de35.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
+      short-id: e8ad90b7cad2ed75
+  - type: vless
+    name: DE德国(mibei77.com 米贝节点分享) (6)
+    server: 185.134.203.106
+    port: 443
+    uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 1.3.3.7
+    sni: 1.3.3.7
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+      short-id: db04ce8bdb8900f1
+  - type: vless
+    name: DE德国(mibei77.com 米贝节点分享) (7)
+    server: 185.134.203.106
+    port: 443
+    uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 1.3.3.7
+    sni: 1.3.3.7
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+      short-id: db04ce8bdb8900f1
+  - type: vless
+    name: DE德国(mibei77.com 米贝节点分享) (8)
+    server: 153.56.230.6
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 0592efg.us8.h1clayd.click
+    sni: 0592efg.us8.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: edge
+    reality-opts:
+      public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+      short-id: bd8f712209a9c283
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 99f2107b03f8
+  - type: vless
+    name: DE德国(mibei77.com 米贝节点分享) (9)
+    server: 179.254.166.6
+    port: 443
+    uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+    udp: true
+    tls: true
+    servername: voucherportal.cleanfoodshop.org
+    sni: voucherportal.cleanfoodshop.org
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    network: grpc
+    grpc-opts:
+      grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  - type: ss
+    name: DE德国(mibei77.com 米贝节点分享) (10)
+    server: 47.254.149.88
+    port: 443
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: DE德国(mibei77.com 米贝节点分享) (11)
+    server: 47.254.149.216
+    port: 443
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: F法国(mibei77.com 米贝节点分享)
+    server: data4.inboxlv.app
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data4.inboxlv.app
+    sni: data4.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: GB英国(mibei77.com 米贝节点分享)
+    server: 194.147.88.91
+    port: 20116
+    uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: betmenvpn.store
+    sni: betmenvpn.store
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
+      short-id: c8ac2d3510a3907b
+  - type: vless
+    name: IE爱尔兰(mibei77.com 米贝节点分享)
+    server: 83.141.70.167
+    port: 443
+    uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: ch.primarymaster.online
+    sni: ch.primarymaster.online
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
+      short-id: 8b8dd8a1c0c468d3
+  - type: vless
+    name: IN印度(mibei77.com 米贝节点分享)
+    server: xray-dmr3b3hy-calm-maple-7.cloady.io
+    port: 443
+    uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+    udp: true
+    tls: true
+    servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+    sni: xray-dmr3b3hy-calm-maple-7.cloady.io
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /0175469f14317d82
+  - type: vless
+    name: IN印度(mibei77.com 米贝节点分享) (2)
+    server: xray-dmr3b3hy-calm-maple-7.cloady.io
+    port: 443
+    uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+    udp: true
+    tls: true
+    servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+    sni: xray-dmr3b3hy-calm-maple-7.cloady.io
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /0175469f14317d82
+      headers:
+        Host: xray-dmr3b3hy-calm-maple-7.cloady.io
+  - type: vless
+    name: IN印度(mibei77.com 米贝节点分享) (3)
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
+  - type: vless
+    name: JP日本(mibei77.com 米贝节点分享)
+    server: 38.47.96.220
+    port: 11424
+    uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+    udp: true
+    tls: true
+    servername: notls.lukongtou.eu.org
+    sni: notls.lukongtou.eu.org
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: Telegram-WangCai2🇨🇳
+      headers:
+        Host: notls.lukongtou.eu.org
+  - type: vless
+    name: JP日本(mibei77.com 米贝节点分享) (2)
+    server: 62.106.75.2
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    sni: jp3.yohototo.top
+    skip-cert-verify: false
+    client-fingerprint: unsafe
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - type: ss
+    name: NL荷兰(mibei77.com 米贝节点分享)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (2)
+    server: 89.124.95.171
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data4.inboxlv.app
+    sni: data4.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (3)
+    server: 6ff5f9t.fi7.h1clayd.click
+    port: 443
+    uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+    udp: true
+    tls: true
+    servername: 6ff5f9t.fi7.h1clayd.click
+    sni: 6ff5f9t.fi7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
+      short-id: 057e3af4c6596d4b
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (4)
+    server: data3.inboxlv.app
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data3.inboxlv.app
+    sni: data3.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (5)
+    server: 89.124.90.213
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data6.inboxlv.app
+    sni: data6.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (6)
+    server: 89.124.93.178
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data3.inboxlv.app
+    sni: data3.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (7)
+    server: 89.124.93.128
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data5.inboxlv.app
+    sni: data5.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (8)
+    server: 89.124.94.227
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data2.inboxlv.app
+    sni: data2.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (9)
+    server: gpuger1.inboxlv.app
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: gpuger1.inboxlv.app
+    sni: gpuger1.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (10)
+    server: data6.inboxlv.app
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data6.inboxlv.app
+    sni: data6.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (11)
+    server: 89.124.93.128
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data5.inboxlv.app
+    sni: data5.inboxlv.app
+    skip-cert-verify: false
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (12)
+    server: data5.inboxlv.app
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data5.inboxlv.app
+    sni: data5.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (13)
+    server: gpuger1.inboxlv.app
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: gpuger1.inboxlv.app
+    sni: gpuger1.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: edge
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (14)
+    server: 89.124.92.143
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: gpuger1.inboxlv.app
+    sni: gpuger1.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (15)
+    server: 89.124.92.143
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: gpuger1.inboxlv.app
+    sni: gpuger1.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (16)
+    server: 89.124.92.143
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: gpuger1.inboxlv.app
+    sni: gpuger1.inboxlv.app
+    skip-cert-verify: false
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (17)
+    server: data5.inboxlv.app
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data5.inboxlv.app
+    sni: data5.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (18)
+    server: 89.124.90.213
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data6.inboxlv.app
+    sni: data6.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (19)
+    server: data2.inboxlv.app
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data2.inboxlv.app
+    sni: data2.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (20)
+    server: 13.141.36.43
+    port: 443
+    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 31b300t.nl18.h1clayd.click
+    sni: 31b300t.nl18.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: KL_OXi6x4KXO7T4xJGhA83SJtXyWXIbskbuGpIcefWY
+      short-id: 6a9539c48b9dbf87
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (21)
+    server: 89.124.92.143
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: gpuger1.inboxlv.app
+    sni: gpuger1.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: safari
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (22)
+    server: 6ff5f9t.fi7.h1clayd.click
+    port: 443
+    uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+    udp: true
+    tls: true
+    servername: 6ff5f9t.fi7.h1clayd.click
+    sni: 6ff5f9t.fi7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
+      short-id: 057e3af4c6596d4b
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (23)
+    server: data3.inboxlv.app
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data3.inboxlv.app
+    sni: data3.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (24)
+    server: gpuger1.inboxlv.app
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: gpuger1.inboxlv.app
+    sni: gpuger1.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: edge
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (25)
+    server: data6.inboxlv.app
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data6.inboxlv.app
+    sni: data6.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: NL荷兰(mibei77.com 米贝节点分享) (26)
+    server: 13.141.36.43
+    port: 443
+    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 31b300t.nl18.h1clayd.click
+    sni: 31b300t.nl18.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: safari
+    reality-opts:
+      public-key: KL_OXi6x4KXO7T4xJGhA83SJtXyWXIbskbuGpIcefWY
+      short-id: 6a9539c48b9dbf87
+  - type: vless
+    name: RU俄罗斯(mibei77.com 米贝节点分享)
+    server: 38.47.116.125
+    port: 443
+    uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+    udp: true
+    tls: true
+    servername: xzf.wzs.cs.do
+    sni: xzf.wzs.cs.do
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+  - type: vless
+    name: RU俄罗斯(mibei77.com 米贝节点分享) (2)
+    server: 185.134.203.106
+    port: 443
+    uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 1.3.3.7
+    sni: 1.3.3.7
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+      short-id: db04ce8bdb8900f1
+  - type: vless
+    name: RU俄罗斯(mibei77.com 米贝节点分享) (3)
+    server: 168.113.143.80
+    port: 443
+    uuid: d6f86ea2-e932-1b61-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: charts.larchstatic.com
+    sni: charts.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
+      short-id: 165001f96060b6bd
+  - type: vless
+    name: RU俄罗斯(mibei77.com 米贝节点分享) (4)
+    server: 168.113.141.103
+    port: 443
+    uuid: d6f86ea2-e932-1b5b-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: charts.larchstatic.com
+    sni: charts.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: safari
+    reality-opts:
+      public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
+      short-id: 165001f96060b6bd
+  - type: vless
+    name: RU俄罗斯(mibei77.com 米贝节点分享) (5)
+    server: 91.215.43.114
+    port: 443
+    uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+    udp: true
+    tls: true
+    servername: session.stream-stars.org
+    sni: session.stream-stars.org
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd
+      headers:
+        Host: session.stream-stars.org
+  - type: vless
+    name: SG新加坡(mibei77.com 米贝节点分享)
+    server: 188.166.231.184
+    port: 443
+    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+    udp: true
+    tls: true
+    servername: v1n4.11676767.xyz
+    sni: v1n4.11676767.xyz
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /pdf/out.html
+      headers:
+        Host: v1n4.11676767.xyz
+  - type: vless
+    name: SG新加坡(mibei77.com 米贝节点分享) (2)
+    server: 140.245.51.48
+    port: 23508
+    uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.iij.ad.jp
+    sni: www.iij.ad.jp
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: b-X0WKbGUh4FDrCf5zMuKOyzPcrpZtkuA1F9JsQxyz4
+  - type: vless
+    name: SG新加坡(mibei77.com 米贝节点分享) (3)
+    server: free.server.darknetlk.com
+    port: 443
+    uuid: 076799f8-d922-4bf1-805d-e758e6eb925f
+    udp: true
+    tls: true
+    servername: free.server.darknetlk.com
+    sni: free.server.darknetlk.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+  - type: ss
+    name: TW台湾(mibei77.com 米贝节点分享)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: TW台湾(mibei77.com 米贝节点分享) (2)
+    server: free.fugui.lol
+    port: 51283
+    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: edge
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: TW台湾(mibei77.com 米贝节点分享) (3)
+    server: free.fugui.lol
+    port: 47396
+    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: TW台湾(mibei77.com 米贝节点分享) (4)
+    server: free.fugui.lol
+    port: 47396
+    uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: TW台湾(mibei77.com 米贝节点分享) (5)
+    server: free.fugui.lol
+    port: 47396
+    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: TW台湾(mibei77.com 米贝节点分享) (6)
+    server: free.fugui.lol
+    port: 51283
+    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: TW台湾(mibei77.com 米贝节点分享) (7)
+    server: free.fugui.lol
+    port: 19482
+    uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: TW台湾(mibei77.com 米贝节点分享) (8)
+    server: free.fugui.lol
+    port: 19482
+    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: TW台湾(mibei77.com 米贝节点分享) (9)
+    server: free.fugui.lol
+    port: 19482
+    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: TW台湾(mibei77.com 米贝节点分享) (10)
+    server: free.fugui.lol
+    port: 19482
+    uuid: a76b07ff-6fde-48d3-9c00-17a17ec3850d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享)
+    server: 83.141.92.168
+    port: 443
+    uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: sladovna.russianpiwo.fun
+    sni: sladovna.russianpiwo.fun
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: kpQWnVk3fEJXfPGFsMerUoPV_ZqUJUJFRnF1FvKyhRY
+      short-id: 7a7d19880a9ee786
+  - type: ss
+    name: US美国(mibei77.com 米贝节点分享) (2)
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (3)
+    server: xray-dmr3b3hy-calm-maple-7.cloady.io
+    port: 443
+    uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+    udp: true
+    tls: true
+    servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+    sni: xray-dmr3b3hy-calm-maple-7.cloady.io
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /0175469f14317d82
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (4)
+    server: help1.digikala-aparat-zula.com
+    port: 443
+    uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
+    udp: true
+    tls: true
+    servername: wallweb8.pages.dev
+    sni: wallweb8.pages.dev
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: wallweb8.pages.dev
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (5)
+    server: 213.111.177.107
+    port: 443
+    uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+    udp: true
+    tls: true
+    servername: vlso5.1d.mom
+    sni: vlso5.1d.mom
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /socks5=888:888@hkip.1d.mom:1080
+      headers:
+        Host: vlso5.1d.mom
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (6)
+    server: 213.111.177.107
+    port: 443
+    uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+    udp: true
+    tls: true
+    servername: vlso5.1d.mom
+    sni: vlso5.1d.mom
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: vlso5.1d.mom
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (7)
+    server: 139.84.242.103
+    port: 443
+    uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+    udp: true
+    tls: true
+    servername: vlso5.1d.mom
+    sni: vlso5.1d.mom
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /socks5=888:888@hkip.1d.mom:1080
+      headers:
+        Host: vlso5.1d.mom
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (8)
+    server: 139.84.242.103
+    port: 443
+    uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+    udp: true
+    tls: true
+    servername: vlso5.1d.mom
+    sni: vlso5.1d.mom
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: vlso5.1d.mom
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (9)
+    server: 8.35.211.73
+    port: 2087
+    uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
+    udp: true
+    tls: true
+    servername: d39333476.pages.dev
+    sni: d39333476.pages.dev
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /resource
+      headers:
+        Host: d39333476.pages.dev
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (10)
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (11)
+    server: 104.17.145.43
+    port: 443
+    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+    udp: true
+    tls: true
+    servername: v1n4.11676767.xyz
+    sni: v1n4.11676767.xyz
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /pdf/out.html
+      headers:
+        Host: v1n4.11676767.xyz
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (12)
+    server: xray-ikmqcro3-rapid-river-6.cloady.io
+    port: 443
+    uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
+    udp: true
+    tls: true
+    servername: xray-ikmqcro3-rapid-river-6.cloady.io
+    sni: xray-ikmqcro3-rapid-river-6.cloady.io
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /c54a815e676d9acc
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (13)
+    server: cccc.88-02.kdns.fr
+    port: 443
+    uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+    udp: true
+    tls: true
+    servername: cccc.88-02.kdns.fr
+    sni: cccc.88-02.kdns.fr
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: aykyi22l8bgHlGwo5C
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (14)
+    server: ccc.88-02.kdns.fr
+    port: 443
+    uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+    udp: true
+    tls: true
+    servername: ccc.88-02.kdns.fr
+    sni: ccc.88-02.kdns.fr
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: WOFNSzCcoVH9g5t0EwoIXDVs
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (15)
+    server: ccc.88-02.kdns.fr
+    port: 443
+    uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+    udp: true
+    tls: true
+    servername: ccc.88-02.kdns.fr
+    sni: ccc.88-02.kdns.fr
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: aykyi22l8bgHlGwo5C
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (16)
+    server: 45.92.143.2
+    port: 443
+    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: f309e0t.fi24.h1clayd.shop
+    sni: f309e0t.fi24.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: safari
+    reality-opts:
+      public-key: tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU
+      short-id: 6fddab1e1e358290
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (17)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (18)
+    server: 72.249.203.37
+    port: 38971
+    uuid: 18EDB6D6-E659-40F4-A21A-06E05CA7BE1C
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.pomona.edu
+    sni: www.pomona.edu
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: stPYGuGThy7DgJlnucvZ8aFtERVWBkDmcIZIwJ2pKWM
+      short-id: 1102461a89568c76
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (19)
+    server: 72.249.203.36
+    port: 38971
+    uuid: 18EDB6D6-E659-40F4-A21A-06E05CA7BE1C
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.pomona.edu
+    sni: www.pomona.edu
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: stPYGuGThy7DgJlnucvZ8aFtERVWBkDmcIZIwJ2pKWM
+      short-id: 1102461a89568c76
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (20)
+    server: 188.114.97.6
+    port: 443
+    uuid: 4bde8d55-d91c-45e9-9b36-e6448a194527
+    udp: true
+    tls: true
+    servername: dfsuporte.garena.com.ex33r.eu.cc
+    sni: dfsuporte.garena.com.ex33r.eu.cc
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /sg-amz
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (21)
+    server: 104.21.219.160
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    sni: jp3.yohototo.top
+    skip-cert-verify: false
+    client-fingerprint: unsafe
+    network: ws
+    ws-opts:
+      path: /tyxyws
+  - type: ss
+    name: US美国(mibei77.com 米贝节点分享) (22)
+    server: 47.254.171.1
+    port: 443
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (23)
+    server: www.zoom.us
+    port: 443
+    uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+    udp: true
+    tls: true
+    servername: matrix.phonicsindia.mobi
+    sni: matrix.phonicsindia.mobi
+    skip-cert-verify: false
+    client-fingerprint: android
+    network: ws
+    ws-opts:
+      path: /
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (24)
+    server: 47.88.32.228
+    port: 443
+    uuid: b04e1509-b825-4846-b4b3-6cf5ddcbc7dd
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.multacom.com
+    sni: www.multacom.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: ElpVaaoycOQUIFphpkOXoGG0D-v4vRyYYRT4sS_S3TI
+      short-id: 71cb51c8561c952a
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (25)
+    server: 83.141.73.90
+    port: 443
+    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: e293c7t.us6.h1clayd.click
+    sni: e293c7t.us6.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+      short-id: 449f801b009f33f4
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (26)
+    server: free.fugui.lol
+    port: 54075
+    uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: random
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (27)
+    server: free.fugui.lol
+    port: 51283
+    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: ss
+    name: US美国(mibei77.com 米贝节点分享) (28)
+    server: 47.254.143.169
+    port: 443
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (29)
+    server: free.fugui.lol
+    port: 51283
+    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (30)
+    server: free.fugui.lol
+    port: 51283
+    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (31)
+    server: data2.inboxlv.app
+    port: 443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: data2.inboxlv.app
+    sni: data2.inboxlv.app
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (32)
+    server: free.fugui.lol
+    port: 54075
+    uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vmess
+    name: US美国(mibei77.com 米贝节点分享) (33)
+    server: 104.21.0.1
+    port: 80
+    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: vmess.lbw666.dpdns.org
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (34)
+    server: free.fugui.lol
+    port: 47396
+    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (35)
+    server: 196.196.148.85
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 5d0319t.nl7.h1clayd.click
+    sni: 5d0319t.nl7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (36)
+    server: wwwwwwww.000000500.xyz
+    port: 443
+    uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+    udp: true
+    tls: true
+    servername: wwwwwwww.000000500.xyz
+    sni: wwwwwwww.000000500.xyz
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: F260WW5wuTEkDLenzOc
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (37)
+    server: 196.196.148.247
+    port: 443
+    uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+    udp: true
+    tls: true
+    servername: 6bab49t.pl4.h1clayd.click
+    sni: 6bab49t.pl4.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
+      short-id: 3fa7061ba75a8305
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (38)
+    server: 196.242.3.9
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: c12d96t.es7.h1clayd.click
+    sni: c12d96t.es7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
+      short-id: 81aa48dc17a132ee
+  - type: vmess
+    name: US美国(mibei77.com 米贝节点分享) (39)
+    server: maintained-therefore-publications-transport.trycloudflare.com
+    port: 443
+    uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: true
+    servername: maintained-therefore-publications-transport.trycloudflare.com
+    sni: maintained-therefore-publications-transport.trycloudflare.com
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+      headers:
+        Host: maintained-therefore-publications-transport.trycloudflare.com
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (40)
+    server: 89.40.0.183
+    port: 443
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    udp: true
+    tls: true
+    servername: bdc5a0t.lt3.h1clayd.click
+    sni: bdc5a0t.lt3.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+      short-id: 0b7a02ad3ef5b4e3
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (41)
+    server: denizafzar.ir
+    port: 2087
+    uuid: 50414e45-4c5f-5a45-5553-e5e81d100220
+    udp: true
+    tls: true
+    servername: g6zw28emu0as.pages.dev
+    sni: g6zw28emu0as.pages.dev
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /stream/PANEL_ZEUS/e5e81d100220
+      headers:
+        Host: g6zw28emu0as.pages.dev
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (42)
+    server: 196.242.3.9
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: c12d96t.es7.h1clayd.click
+    sni: c12d96t.es7.h1clayd.click
+    skip-cert-verify: false
+    reality-opts:
+      public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
+      short-id: 81aa48dc17a132ee
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (43)
+    server: 6d0d3ct.se1.h1clayd.click
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    udp: true
+    tls: true
+    servername: 6d0d3ct.se1.h1clayd.click
+    sni: 6d0d3ct.se1.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (44)
+    server: 1.55-p1.kdns.fr
+    port: 443
+    uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+    udp: true
+    tls: true
+    servername: 1.55-p1.kdns.fr
+    sni: 1.55-p1.kdns.fr
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (45)
+    server: s.55-p1.kdns.fr
+    port: 443
+    uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+    udp: true
+    tls: true
+    servername: s.55-p1.kdns.fr
+    sni: s.55-p1.kdns.fr
+    skip-cert-verify: false
+    alpn:
+      - h2
+      - http/1.1
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (46)
+    server: vless3.gem-audio2.us.ci
+    port: 443
+    uuid: f14f0e7d-bcb0-416b-855a-17344b0242b9
+    udp: true
+    tls: true
+    servername: vless3.gem-audio2.us.ci
+    sni: vless3.gem-audio2.us.ci
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /fp=chrome
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (47)
+    server: 6ff5f9t.fi7.h1clayd.click
+    port: 443
+    uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+    udp: true
+    tls: true
+    servername: 6ff5f9t.fi7.h1clayd.click
+    sni: 6ff5f9t.fi7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
+      short-id: 057e3af4c6596d4b
+  - type: vless
+    name: US美国(mibei77.com 米贝节点分享) (48)
+    server: 188.114.97.6
+    port: 443
+    uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+    udp: true
+    tls: true
+    servername: edge.yzkvm.top
+    sni: edge.yzkvm.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /fp=chrome
+      headers:
+        Host: edge.yzkvm.top
+proxy-groups:
+  - name: 🚀 节点选择
+    type: select
+    proxies:
+      - ♻️ 自动选择
+      - DIRECT
+      - 阿拉伯(mibei77.com 米贝节点分享)
+      - 阿拉伯(mibei77.com 米贝节点分享) (2)
+      - 爱尔兰(mibei77.com 米贝节点分享)
+      - 爱尔兰(mibei77.com 米贝节点分享) (2)
+      - 爱尔兰(mibei77.com 米贝节点分享) (3)
+      - 爱尔兰(mibei77.com 米贝节点分享) (4)
+      - 爱尔兰(mibei77.com 米贝节点分享) (5)
+      - 爱尔兰(mibei77.com 米贝节点分享) (6)
+      - 爱尔兰(mibei77.com 米贝节点分享) (7)
+      - 奥地利(mibei77.com 米贝节点分享)
+      - 南非(mibei77.com 米贝节点分享)
+      - 南非(mibei77.com 米贝节点分享) (2)
+      - 尼日尔(mibei77.com 米贝节点分享)
+      - 瑞典(mibei77.com 米贝节点分享)
+      - 塞浦路斯(mibei77.com 米贝节点分享)
+      - 塞浦路斯(mibei77.com 米贝节点分享) (2)
+      - 塞浦路斯(mibei77.com 米贝节点分享) (3)
+      - 西班牙(mibei77.com 米贝节点分享)
+      - 西班牙(mibei77.com 米贝节点分享) (2)
+      - 西班牙(mibei77.com 米贝节点分享) (3)
+      - 西班牙(mibei77.com 米贝节点分享) (4)
+      - 西班牙(mibei77.com 米贝节点分享) (5)
+      - 伊朗(mibei77.com 米贝节点分享)
+      - 伊朗(mibei77.com 米贝节点分享) (2)
+      - 伊朗(mibei77.com 米贝节点分享) (3)
+      - 伊朗(mibei77.com 米贝节点分享) (4)
+      - 意大利(mibei77.com 米贝节点分享)
+      - 意大利(mibei77.com 米贝节点分享) (2)
+      - 意大利(mibei77.com 米贝节点分享) (3)
+      - 意大利(mibei77.com 米贝节点分享) (4)
+      - 意大利(mibei77.com 米贝节点分享) (5)
+      - 意大利(mibei77.com 米贝节点分享) (6)
+      - 意大利(mibei77.com 米贝节点分享) (7)
+      - 意大利(mibei77.com 米贝节点分享) (8)
+      - 意大利(mibei77.com 米贝节点分享) (9)
+      - 印度尼西亚(mibei77.com 米贝节点分享)
+      - 印尼(mibei77.com 米贝节点分享)
+      - AE阿拉伯(mibei77.com 米贝节点分享)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (2)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (3)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (4)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (5)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (6)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (7)
+      - CA加拿大(mibei77.com 米贝节点分享)
+      - CA加拿大(mibei77.com 米贝节点分享) (2)
+      - CA加拿大(mibei77.com 米贝节点分享) (3)
+      - CA加拿大(mibei77.com 米贝节点分享) (4)
+      - DE德国(mibei77.com 米贝节点分享)
+      - DE德国(mibei77.com 米贝节点分享) (2)
+      - DE德国(mibei77.com 米贝节点分享) (3)
+      - DE德国(mibei77.com 米贝节点分享) (4)
+      - DE德国(mibei77.com 米贝节点分享) (5)
+      - DE德国(mibei77.com 米贝节点分享) (6)
+      - DE德国(mibei77.com 米贝节点分享) (7)
+      - DE德国(mibei77.com 米贝节点分享) (8)
+      - DE德国(mibei77.com 米贝节点分享) (9)
+      - DE德国(mibei77.com 米贝节点分享) (10)
+      - DE德国(mibei77.com 米贝节点分享) (11)
+      - F法国(mibei77.com 米贝节点分享)
+      - GB英国(mibei77.com 米贝节点分享)
+      - IE爱尔兰(mibei77.com 米贝节点分享)
+      - IN印度(mibei77.com 米贝节点分享)
+      - IN印度(mibei77.com 米贝节点分享) (2)
+      - IN印度(mibei77.com 米贝节点分享) (3)
+      - JP日本(mibei77.com 米贝节点分享)
+      - JP日本(mibei77.com 米贝节点分享) (2)
+      - NL荷兰(mibei77.com 米贝节点分享)
+      - NL荷兰(mibei77.com 米贝节点分享) (2)
+      - NL荷兰(mibei77.com 米贝节点分享) (3)
+      - NL荷兰(mibei77.com 米贝节点分享) (4)
+      - NL荷兰(mibei77.com 米贝节点分享) (5)
+      - NL荷兰(mibei77.com 米贝节点分享) (6)
+      - NL荷兰(mibei77.com 米贝节点分享) (7)
+      - NL荷兰(mibei77.com 米贝节点分享) (8)
+      - NL荷兰(mibei77.com 米贝节点分享) (9)
+      - NL荷兰(mibei77.com 米贝节点分享) (10)
+      - NL荷兰(mibei77.com 米贝节点分享) (11)
+      - NL荷兰(mibei77.com 米贝节点分享) (12)
+      - NL荷兰(mibei77.com 米贝节点分享) (13)
+      - NL荷兰(mibei77.com 米贝节点分享) (14)
+      - NL荷兰(mibei77.com 米贝节点分享) (15)
+      - NL荷兰(mibei77.com 米贝节点分享) (16)
+      - NL荷兰(mibei77.com 米贝节点分享) (17)
+      - NL荷兰(mibei77.com 米贝节点分享) (18)
+      - NL荷兰(mibei77.com 米贝节点分享) (19)
+      - NL荷兰(mibei77.com 米贝节点分享) (20)
+      - NL荷兰(mibei77.com 米贝节点分享) (21)
+      - NL荷兰(mibei77.com 米贝节点分享) (22)
+      - NL荷兰(mibei77.com 米贝节点分享) (23)
+      - NL荷兰(mibei77.com 米贝节点分享) (24)
+      - NL荷兰(mibei77.com 米贝节点分享) (25)
+      - NL荷兰(mibei77.com 米贝节点分享) (26)
+      - RU俄罗斯(mibei77.com 米贝节点分享)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (2)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (3)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (4)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (5)
+      - SG新加坡(mibei77.com 米贝节点分享)
+      - SG新加坡(mibei77.com 米贝节点分享) (2)
+      - SG新加坡(mibei77.com 米贝节点分享) (3)
+      - TW台湾(mibei77.com 米贝节点分享)
+      - TW台湾(mibei77.com 米贝节点分享) (2)
+      - TW台湾(mibei77.com 米贝节点分享) (3)
+      - TW台湾(mibei77.com 米贝节点分享) (4)
+      - TW台湾(mibei77.com 米贝节点分享) (5)
+      - TW台湾(mibei77.com 米贝节点分享) (6)
+      - TW台湾(mibei77.com 米贝节点分享) (7)
+      - TW台湾(mibei77.com 米贝节点分享) (8)
+      - TW台湾(mibei77.com 米贝节点分享) (9)
+      - TW台湾(mibei77.com 米贝节点分享) (10)
+      - US美国(mibei77.com 米贝节点分享)
+      - US美国(mibei77.com 米贝节点分享) (2)
+      - US美国(mibei77.com 米贝节点分享) (3)
+      - US美国(mibei77.com 米贝节点分享) (4)
+      - US美国(mibei77.com 米贝节点分享) (5)
+      - US美国(mibei77.com 米贝节点分享) (6)
+      - US美国(mibei77.com 米贝节点分享) (7)
+      - US美国(mibei77.com 米贝节点分享) (8)
+      - US美国(mibei77.com 米贝节点分享) (9)
+      - US美国(mibei77.com 米贝节点分享) (10)
+      - US美国(mibei77.com 米贝节点分享) (11)
+      - US美国(mibei77.com 米贝节点分享) (12)
+      - US美国(mibei77.com 米贝节点分享) (13)
+      - US美国(mibei77.com 米贝节点分享) (14)
+      - US美国(mibei77.com 米贝节点分享) (15)
+      - US美国(mibei77.com 米贝节点分享) (16)
+      - US美国(mibei77.com 米贝节点分享) (17)
+      - US美国(mibei77.com 米贝节点分享) (18)
+      - US美国(mibei77.com 米贝节点分享) (19)
+      - US美国(mibei77.com 米贝节点分享) (20)
+      - US美国(mibei77.com 米贝节点分享) (21)
+      - US美国(mibei77.com 米贝节点分享) (22)
+      - US美国(mibei77.com 米贝节点分享) (23)
+      - US美国(mibei77.com 米贝节点分享) (24)
+      - US美国(mibei77.com 米贝节点分享) (25)
+      - US美国(mibei77.com 米贝节点分享) (26)
+      - US美国(mibei77.com 米贝节点分享) (27)
+      - US美国(mibei77.com 米贝节点分享) (28)
+      - US美国(mibei77.com 米贝节点分享) (29)
+      - US美国(mibei77.com 米贝节点分享) (30)
+      - US美国(mibei77.com 米贝节点分享) (31)
+      - US美国(mibei77.com 米贝节点分享) (32)
+      - US美国(mibei77.com 米贝节点分享) (33)
+      - US美国(mibei77.com 米贝节点分享) (34)
+      - US美国(mibei77.com 米贝节点分享) (35)
+      - US美国(mibei77.com 米贝节点分享) (36)
+      - US美国(mibei77.com 米贝节点分享) (37)
+      - US美国(mibei77.com 米贝节点分享) (38)
+      - US美国(mibei77.com 米贝节点分享) (39)
+      - US美国(mibei77.com 米贝节点分享) (40)
+      - US美国(mibei77.com 米贝节点分享) (41)
+      - US美国(mibei77.com 米贝节点分享) (42)
+      - US美国(mibei77.com 米贝节点分享) (43)
+      - US美国(mibei77.com 米贝节点分享) (44)
+      - US美国(mibei77.com 米贝节点分享) (45)
+      - US美国(mibei77.com 米贝节点分享) (46)
+      - US美国(mibei77.com 米贝节点分享) (47)
+      - US美国(mibei77.com 米贝节点分享) (48)
+  - name: ♻️ 自动选择
+    type: url-test
+    proxies:
+      - 阿拉伯(mibei77.com 米贝节点分享)
+      - 阿拉伯(mibei77.com 米贝节点分享) (2)
+      - 爱尔兰(mibei77.com 米贝节点分享)
+      - 爱尔兰(mibei77.com 米贝节点分享) (2)
+      - 爱尔兰(mibei77.com 米贝节点分享) (3)
+      - 爱尔兰(mibei77.com 米贝节点分享) (4)
+      - 爱尔兰(mibei77.com 米贝节点分享) (5)
+      - 爱尔兰(mibei77.com 米贝节点分享) (6)
+      - 爱尔兰(mibei77.com 米贝节点分享) (7)
+      - 奥地利(mibei77.com 米贝节点分享)
+      - 南非(mibei77.com 米贝节点分享)
+      - 南非(mibei77.com 米贝节点分享) (2)
+      - 尼日尔(mibei77.com 米贝节点分享)
+      - 瑞典(mibei77.com 米贝节点分享)
+      - 塞浦路斯(mibei77.com 米贝节点分享)
+      - 塞浦路斯(mibei77.com 米贝节点分享) (2)
+      - 塞浦路斯(mibei77.com 米贝节点分享) (3)
+      - 西班牙(mibei77.com 米贝节点分享)
+      - 西班牙(mibei77.com 米贝节点分享) (2)
+      - 西班牙(mibei77.com 米贝节点分享) (3)
+      - 西班牙(mibei77.com 米贝节点分享) (4)
+      - 西班牙(mibei77.com 米贝节点分享) (5)
+      - 伊朗(mibei77.com 米贝节点分享)
+      - 伊朗(mibei77.com 米贝节点分享) (2)
+      - 伊朗(mibei77.com 米贝节点分享) (3)
+      - 伊朗(mibei77.com 米贝节点分享) (4)
+      - 意大利(mibei77.com 米贝节点分享)
+      - 意大利(mibei77.com 米贝节点分享) (2)
+      - 意大利(mibei77.com 米贝节点分享) (3)
+      - 意大利(mibei77.com 米贝节点分享) (4)
+      - 意大利(mibei77.com 米贝节点分享) (5)
+      - 意大利(mibei77.com 米贝节点分享) (6)
+      - 意大利(mibei77.com 米贝节点分享) (7)
+      - 意大利(mibei77.com 米贝节点分享) (8)
+      - 意大利(mibei77.com 米贝节点分享) (9)
+      - 印度尼西亚(mibei77.com 米贝节点分享)
+      - 印尼(mibei77.com 米贝节点分享)
+      - AE阿拉伯(mibei77.com 米贝节点分享)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (2)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (3)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (4)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (5)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (6)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (7)
+      - CA加拿大(mibei77.com 米贝节点分享)
+      - CA加拿大(mibei77.com 米贝节点分享) (2)
+      - CA加拿大(mibei77.com 米贝节点分享) (3)
+      - CA加拿大(mibei77.com 米贝节点分享) (4)
+      - DE德国(mibei77.com 米贝节点分享)
+      - DE德国(mibei77.com 米贝节点分享) (2)
+      - DE德国(mibei77.com 米贝节点分享) (3)
+      - DE德国(mibei77.com 米贝节点分享) (4)
+      - DE德国(mibei77.com 米贝节点分享) (5)
+      - DE德国(mibei77.com 米贝节点分享) (6)
+      - DE德国(mibei77.com 米贝节点分享) (7)
+      - DE德国(mibei77.com 米贝节点分享) (8)
+      - DE德国(mibei77.com 米贝节点分享) (9)
+      - DE德国(mibei77.com 米贝节点分享) (10)
+      - DE德国(mibei77.com 米贝节点分享) (11)
+      - F法国(mibei77.com 米贝节点分享)
+      - GB英国(mibei77.com 米贝节点分享)
+      - IE爱尔兰(mibei77.com 米贝节点分享)
+      - IN印度(mibei77.com 米贝节点分享)
+      - IN印度(mibei77.com 米贝节点分享) (2)
+      - IN印度(mibei77.com 米贝节点分享) (3)
+      - JP日本(mibei77.com 米贝节点分享)
+      - JP日本(mibei77.com 米贝节点分享) (2)
+      - NL荷兰(mibei77.com 米贝节点分享)
+      - NL荷兰(mibei77.com 米贝节点分享) (2)
+      - NL荷兰(mibei77.com 米贝节点分享) (3)
+      - NL荷兰(mibei77.com 米贝节点分享) (4)
+      - NL荷兰(mibei77.com 米贝节点分享) (5)
+      - NL荷兰(mibei77.com 米贝节点分享) (6)
+      - NL荷兰(mibei77.com 米贝节点分享) (7)
+      - NL荷兰(mibei77.com 米贝节点分享) (8)
+      - NL荷兰(mibei77.com 米贝节点分享) (9)
+      - NL荷兰(mibei77.com 米贝节点分享) (10)
+      - NL荷兰(mibei77.com 米贝节点分享) (11)
+      - NL荷兰(mibei77.com 米贝节点分享) (12)
+      - NL荷兰(mibei77.com 米贝节点分享) (13)
+      - NL荷兰(mibei77.com 米贝节点分享) (14)
+      - NL荷兰(mibei77.com 米贝节点分享) (15)
+      - NL荷兰(mibei77.com 米贝节点分享) (16)
+      - NL荷兰(mibei77.com 米贝节点分享) (17)
+      - NL荷兰(mibei77.com 米贝节点分享) (18)
+      - NL荷兰(mibei77.com 米贝节点分享) (19)
+      - NL荷兰(mibei77.com 米贝节点分享) (20)
+      - NL荷兰(mibei77.com 米贝节点分享) (21)
+      - NL荷兰(mibei77.com 米贝节点分享) (22)
+      - NL荷兰(mibei77.com 米贝节点分享) (23)
+      - NL荷兰(mibei77.com 米贝节点分享) (24)
+      - NL荷兰(mibei77.com 米贝节点分享) (25)
+      - NL荷兰(mibei77.com 米贝节点分享) (26)
+      - RU俄罗斯(mibei77.com 米贝节点分享)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (2)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (3)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (4)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (5)
+      - SG新加坡(mibei77.com 米贝节点分享)
+      - SG新加坡(mibei77.com 米贝节点分享) (2)
+      - SG新加坡(mibei77.com 米贝节点分享) (3)
+      - TW台湾(mibei77.com 米贝节点分享)
+      - TW台湾(mibei77.com 米贝节点分享) (2)
+      - TW台湾(mibei77.com 米贝节点分享) (3)
+      - TW台湾(mibei77.com 米贝节点分享) (4)
+      - TW台湾(mibei77.com 米贝节点分享) (5)
+      - TW台湾(mibei77.com 米贝节点分享) (6)
+      - TW台湾(mibei77.com 米贝节点分享) (7)
+      - TW台湾(mibei77.com 米贝节点分享) (8)
+      - TW台湾(mibei77.com 米贝节点分享) (9)
+      - TW台湾(mibei77.com 米贝节点分享) (10)
+      - US美国(mibei77.com 米贝节点分享)
+      - US美国(mibei77.com 米贝节点分享) (2)
+      - US美国(mibei77.com 米贝节点分享) (3)
+      - US美国(mibei77.com 米贝节点分享) (4)
+      - US美国(mibei77.com 米贝节点分享) (5)
+      - US美国(mibei77.com 米贝节点分享) (6)
+      - US美国(mibei77.com 米贝节点分享) (7)
+      - US美国(mibei77.com 米贝节点分享) (8)
+      - US美国(mibei77.com 米贝节点分享) (9)
+      - US美国(mibei77.com 米贝节点分享) (10)
+      - US美国(mibei77.com 米贝节点分享) (11)
+      - US美国(mibei77.com 米贝节点分享) (12)
+      - US美国(mibei77.com 米贝节点分享) (13)
+      - US美国(mibei77.com 米贝节点分享) (14)
+      - US美国(mibei77.com 米贝节点分享) (15)
+      - US美国(mibei77.com 米贝节点分享) (16)
+      - US美国(mibei77.com 米贝节点分享) (17)
+      - US美国(mibei77.com 米贝节点分享) (18)
+      - US美国(mibei77.com 米贝节点分享) (19)
+      - US美国(mibei77.com 米贝节点分享) (20)
+      - US美国(mibei77.com 米贝节点分享) (21)
+      - US美国(mibei77.com 米贝节点分享) (22)
+      - US美国(mibei77.com 米贝节点分享) (23)
+      - US美国(mibei77.com 米贝节点分享) (24)
+      - US美国(mibei77.com 米贝节点分享) (25)
+      - US美国(mibei77.com 米贝节点分享) (26)
+      - US美国(mibei77.com 米贝节点分享) (27)
+      - US美国(mibei77.com 米贝节点分享) (28)
+      - US美国(mibei77.com 米贝节点分享) (29)
+      - US美国(mibei77.com 米贝节点分享) (30)
+      - US美国(mibei77.com 米贝节点分享) (31)
+      - US美国(mibei77.com 米贝节点分享) (32)
+      - US美国(mibei77.com 米贝节点分享) (33)
+      - US美国(mibei77.com 米贝节点分享) (34)
+      - US美国(mibei77.com 米贝节点分享) (35)
+      - US美国(mibei77.com 米贝节点分享) (36)
+      - US美国(mibei77.com 米贝节点分享) (37)
+      - US美国(mibei77.com 米贝节点分享) (38)
+      - US美国(mibei77.com 米贝节点分享) (39)
+      - US美国(mibei77.com 米贝节点分享) (40)
+      - US美国(mibei77.com 米贝节点分享) (41)
+      - US美国(mibei77.com 米贝节点分享) (42)
+      - US美国(mibei77.com 米贝节点分享) (43)
+      - US美国(mibei77.com 米贝节点分享) (44)
+      - US美国(mibei77.com 米贝节点分享) (45)
+      - US美国(mibei77.com 米贝节点分享) (46)
+      - US美国(mibei77.com 米贝节点分享) (47)
+      - US美国(mibei77.com 米贝节点分享) (48)
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🌍 国外媒体
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - ♻️ 自动选择
+      - 🎯 全球直连
+      - 阿拉伯(mibei77.com 米贝节点分享)
+      - 阿拉伯(mibei77.com 米贝节点分享) (2)
+      - 爱尔兰(mibei77.com 米贝节点分享)
+      - 爱尔兰(mibei77.com 米贝节点分享) (2)
+      - 爱尔兰(mibei77.com 米贝节点分享) (3)
+      - 爱尔兰(mibei77.com 米贝节点分享) (4)
+      - 爱尔兰(mibei77.com 米贝节点分享) (5)
+      - 爱尔兰(mibei77.com 米贝节点分享) (6)
+      - 爱尔兰(mibei77.com 米贝节点分享) (7)
+      - 奥地利(mibei77.com 米贝节点分享)
+      - 南非(mibei77.com 米贝节点分享)
+      - 南非(mibei77.com 米贝节点分享) (2)
+      - 尼日尔(mibei77.com 米贝节点分享)
+      - 瑞典(mibei77.com 米贝节点分享)
+      - 塞浦路斯(mibei77.com 米贝节点分享)
+      - 塞浦路斯(mibei77.com 米贝节点分享) (2)
+      - 塞浦路斯(mibei77.com 米贝节点分享) (3)
+      - 西班牙(mibei77.com 米贝节点分享)
+      - 西班牙(mibei77.com 米贝节点分享) (2)
+      - 西班牙(mibei77.com 米贝节点分享) (3)
+      - 西班牙(mibei77.com 米贝节点分享) (4)
+      - 西班牙(mibei77.com 米贝节点分享) (5)
+      - 伊朗(mibei77.com 米贝节点分享)
+      - 伊朗(mibei77.com 米贝节点分享) (2)
+      - 伊朗(mibei77.com 米贝节点分享) (3)
+      - 伊朗(mibei77.com 米贝节点分享) (4)
+      - 意大利(mibei77.com 米贝节点分享)
+      - 意大利(mibei77.com 米贝节点分享) (2)
+      - 意大利(mibei77.com 米贝节点分享) (3)
+      - 意大利(mibei77.com 米贝节点分享) (4)
+      - 意大利(mibei77.com 米贝节点分享) (5)
+      - 意大利(mibei77.com 米贝节点分享) (6)
+      - 意大利(mibei77.com 米贝节点分享) (7)
+      - 意大利(mibei77.com 米贝节点分享) (8)
+      - 意大利(mibei77.com 米贝节点分享) (9)
+      - 印度尼西亚(mibei77.com 米贝节点分享)
+      - 印尼(mibei77.com 米贝节点分享)
+      - AE阿拉伯(mibei77.com 米贝节点分享)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (2)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (3)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (4)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (5)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (6)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (7)
+      - CA加拿大(mibei77.com 米贝节点分享)
+      - CA加拿大(mibei77.com 米贝节点分享) (2)
+      - CA加拿大(mibei77.com 米贝节点分享) (3)
+      - CA加拿大(mibei77.com 米贝节点分享) (4)
+      - DE德国(mibei77.com 米贝节点分享)
+      - DE德国(mibei77.com 米贝节点分享) (2)
+      - DE德国(mibei77.com 米贝节点分享) (3)
+      - DE德国(mibei77.com 米贝节点分享) (4)
+      - DE德国(mibei77.com 米贝节点分享) (5)
+      - DE德国(mibei77.com 米贝节点分享) (6)
+      - DE德国(mibei77.com 米贝节点分享) (7)
+      - DE德国(mibei77.com 米贝节点分享) (8)
+      - DE德国(mibei77.com 米贝节点分享) (9)
+      - DE德国(mibei77.com 米贝节点分享) (10)
+      - DE德国(mibei77.com 米贝节点分享) (11)
+      - F法国(mibei77.com 米贝节点分享)
+      - GB英国(mibei77.com 米贝节点分享)
+      - IE爱尔兰(mibei77.com 米贝节点分享)
+      - IN印度(mibei77.com 米贝节点分享)
+      - IN印度(mibei77.com 米贝节点分享) (2)
+      - IN印度(mibei77.com 米贝节点分享) (3)
+      - JP日本(mibei77.com 米贝节点分享)
+      - JP日本(mibei77.com 米贝节点分享) (2)
+      - NL荷兰(mibei77.com 米贝节点分享)
+      - NL荷兰(mibei77.com 米贝节点分享) (2)
+      - NL荷兰(mibei77.com 米贝节点分享) (3)
+      - NL荷兰(mibei77.com 米贝节点分享) (4)
+      - NL荷兰(mibei77.com 米贝节点分享) (5)
+      - NL荷兰(mibei77.com 米贝节点分享) (6)
+      - NL荷兰(mibei77.com 米贝节点分享) (7)
+      - NL荷兰(mibei77.com 米贝节点分享) (8)
+      - NL荷兰(mibei77.com 米贝节点分享) (9)
+      - NL荷兰(mibei77.com 米贝节点分享) (10)
+      - NL荷兰(mibei77.com 米贝节点分享) (11)
+      - NL荷兰(mibei77.com 米贝节点分享) (12)
+      - NL荷兰(mibei77.com 米贝节点分享) (13)
+      - NL荷兰(mibei77.com 米贝节点分享) (14)
+      - NL荷兰(mibei77.com 米贝节点分享) (15)
+      - NL荷兰(mibei77.com 米贝节点分享) (16)
+      - NL荷兰(mibei77.com 米贝节点分享) (17)
+      - NL荷兰(mibei77.com 米贝节点分享) (18)
+      - NL荷兰(mibei77.com 米贝节点分享) (19)
+      - NL荷兰(mibei77.com 米贝节点分享) (20)
+      - NL荷兰(mibei77.com 米贝节点分享) (21)
+      - NL荷兰(mibei77.com 米贝节点分享) (22)
+      - NL荷兰(mibei77.com 米贝节点分享) (23)
+      - NL荷兰(mibei77.com 米贝节点分享) (24)
+      - NL荷兰(mibei77.com 米贝节点分享) (25)
+      - NL荷兰(mibei77.com 米贝节点分享) (26)
+      - RU俄罗斯(mibei77.com 米贝节点分享)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (2)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (3)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (4)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (5)
+      - SG新加坡(mibei77.com 米贝节点分享)
+      - SG新加坡(mibei77.com 米贝节点分享) (2)
+      - SG新加坡(mibei77.com 米贝节点分享) (3)
+      - TW台湾(mibei77.com 米贝节点分享)
+      - TW台湾(mibei77.com 米贝节点分享) (2)
+      - TW台湾(mibei77.com 米贝节点分享) (3)
+      - TW台湾(mibei77.com 米贝节点分享) (4)
+      - TW台湾(mibei77.com 米贝节点分享) (5)
+      - TW台湾(mibei77.com 米贝节点分享) (6)
+      - TW台湾(mibei77.com 米贝节点分享) (7)
+      - TW台湾(mibei77.com 米贝节点分享) (8)
+      - TW台湾(mibei77.com 米贝节点分享) (9)
+      - TW台湾(mibei77.com 米贝节点分享) (10)
+      - US美国(mibei77.com 米贝节点分享)
+      - US美国(mibei77.com 米贝节点分享) (2)
+      - US美国(mibei77.com 米贝节点分享) (3)
+      - US美国(mibei77.com 米贝节点分享) (4)
+      - US美国(mibei77.com 米贝节点分享) (5)
+      - US美国(mibei77.com 米贝节点分享) (6)
+      - US美国(mibei77.com 米贝节点分享) (7)
+      - US美国(mibei77.com 米贝节点分享) (8)
+      - US美国(mibei77.com 米贝节点分享) (9)
+      - US美国(mibei77.com 米贝节点分享) (10)
+      - US美国(mibei77.com 米贝节点分享) (11)
+      - US美国(mibei77.com 米贝节点分享) (12)
+      - US美国(mibei77.com 米贝节点分享) (13)
+      - US美国(mibei77.com 米贝节点分享) (14)
+      - US美国(mibei77.com 米贝节点分享) (15)
+      - US美国(mibei77.com 米贝节点分享) (16)
+      - US美国(mibei77.com 米贝节点分享) (17)
+      - US美国(mibei77.com 米贝节点分享) (18)
+      - US美国(mibei77.com 米贝节点分享) (19)
+      - US美国(mibei77.com 米贝节点分享) (20)
+      - US美国(mibei77.com 米贝节点分享) (21)
+      - US美国(mibei77.com 米贝节点分享) (22)
+      - US美国(mibei77.com 米贝节点分享) (23)
+      - US美国(mibei77.com 米贝节点分享) (24)
+      - US美国(mibei77.com 米贝节点分享) (25)
+      - US美国(mibei77.com 米贝节点分享) (26)
+      - US美国(mibei77.com 米贝节点分享) (27)
+      - US美国(mibei77.com 米贝节点分享) (28)
+      - US美国(mibei77.com 米贝节点分享) (29)
+      - US美国(mibei77.com 米贝节点分享) (30)
+      - US美国(mibei77.com 米贝节点分享) (31)
+      - US美国(mibei77.com 米贝节点分享) (32)
+      - US美国(mibei77.com 米贝节点分享) (33)
+      - US美国(mibei77.com 米贝节点分享) (34)
+      - US美国(mibei77.com 米贝节点分享) (35)
+      - US美国(mibei77.com 米贝节点分享) (36)
+      - US美国(mibei77.com 米贝节点分享) (37)
+      - US美国(mibei77.com 米贝节点分享) (38)
+      - US美国(mibei77.com 米贝节点分享) (39)
+      - US美国(mibei77.com 米贝节点分享) (40)
+      - US美国(mibei77.com 米贝节点分享) (41)
+      - US美国(mibei77.com 米贝节点分享) (42)
+      - US美国(mibei77.com 米贝节点分享) (43)
+      - US美国(mibei77.com 米贝节点分享) (44)
+      - US美国(mibei77.com 米贝节点分享) (45)
+      - US美国(mibei77.com 米贝节点分享) (46)
+      - US美国(mibei77.com 米贝节点分享) (47)
+      - US美国(mibei77.com 米贝节点分享) (48)
+  - name: 📲 电报信息
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - 阿拉伯(mibei77.com 米贝节点分享)
+      - 阿拉伯(mibei77.com 米贝节点分享) (2)
+      - 爱尔兰(mibei77.com 米贝节点分享)
+      - 爱尔兰(mibei77.com 米贝节点分享) (2)
+      - 爱尔兰(mibei77.com 米贝节点分享) (3)
+      - 爱尔兰(mibei77.com 米贝节点分享) (4)
+      - 爱尔兰(mibei77.com 米贝节点分享) (5)
+      - 爱尔兰(mibei77.com 米贝节点分享) (6)
+      - 爱尔兰(mibei77.com 米贝节点分享) (7)
+      - 奥地利(mibei77.com 米贝节点分享)
+      - 南非(mibei77.com 米贝节点分享)
+      - 南非(mibei77.com 米贝节点分享) (2)
+      - 尼日尔(mibei77.com 米贝节点分享)
+      - 瑞典(mibei77.com 米贝节点分享)
+      - 塞浦路斯(mibei77.com 米贝节点分享)
+      - 塞浦路斯(mibei77.com 米贝节点分享) (2)
+      - 塞浦路斯(mibei77.com 米贝节点分享) (3)
+      - 西班牙(mibei77.com 米贝节点分享)
+      - 西班牙(mibei77.com 米贝节点分享) (2)
+      - 西班牙(mibei77.com 米贝节点分享) (3)
+      - 西班牙(mibei77.com 米贝节点分享) (4)
+      - 西班牙(mibei77.com 米贝节点分享) (5)
+      - 伊朗(mibei77.com 米贝节点分享)
+      - 伊朗(mibei77.com 米贝节点分享) (2)
+      - 伊朗(mibei77.com 米贝节点分享) (3)
+      - 伊朗(mibei77.com 米贝节点分享) (4)
+      - 意大利(mibei77.com 米贝节点分享)
+      - 意大利(mibei77.com 米贝节点分享) (2)
+      - 意大利(mibei77.com 米贝节点分享) (3)
+      - 意大利(mibei77.com 米贝节点分享) (4)
+      - 意大利(mibei77.com 米贝节点分享) (5)
+      - 意大利(mibei77.com 米贝节点分享) (6)
+      - 意大利(mibei77.com 米贝节点分享) (7)
+      - 意大利(mibei77.com 米贝节点分享) (8)
+      - 意大利(mibei77.com 米贝节点分享) (9)
+      - 印度尼西亚(mibei77.com 米贝节点分享)
+      - 印尼(mibei77.com 米贝节点分享)
+      - AE阿拉伯(mibei77.com 米贝节点分享)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (2)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (3)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (4)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (5)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (6)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (7)
+      - CA加拿大(mibei77.com 米贝节点分享)
+      - CA加拿大(mibei77.com 米贝节点分享) (2)
+      - CA加拿大(mibei77.com 米贝节点分享) (3)
+      - CA加拿大(mibei77.com 米贝节点分享) (4)
+      - DE德国(mibei77.com 米贝节点分享)
+      - DE德国(mibei77.com 米贝节点分享) (2)
+      - DE德国(mibei77.com 米贝节点分享) (3)
+      - DE德国(mibei77.com 米贝节点分享) (4)
+      - DE德国(mibei77.com 米贝节点分享) (5)
+      - DE德国(mibei77.com 米贝节点分享) (6)
+      - DE德国(mibei77.com 米贝节点分享) (7)
+      - DE德国(mibei77.com 米贝节点分享) (8)
+      - DE德国(mibei77.com 米贝节点分享) (9)
+      - DE德国(mibei77.com 米贝节点分享) (10)
+      - DE德国(mibei77.com 米贝节点分享) (11)
+      - F法国(mibei77.com 米贝节点分享)
+      - GB英国(mibei77.com 米贝节点分享)
+      - IE爱尔兰(mibei77.com 米贝节点分享)
+      - IN印度(mibei77.com 米贝节点分享)
+      - IN印度(mibei77.com 米贝节点分享) (2)
+      - IN印度(mibei77.com 米贝节点分享) (3)
+      - JP日本(mibei77.com 米贝节点分享)
+      - JP日本(mibei77.com 米贝节点分享) (2)
+      - NL荷兰(mibei77.com 米贝节点分享)
+      - NL荷兰(mibei77.com 米贝节点分享) (2)
+      - NL荷兰(mibei77.com 米贝节点分享) (3)
+      - NL荷兰(mibei77.com 米贝节点分享) (4)
+      - NL荷兰(mibei77.com 米贝节点分享) (5)
+      - NL荷兰(mibei77.com 米贝节点分享) (6)
+      - NL荷兰(mibei77.com 米贝节点分享) (7)
+      - NL荷兰(mibei77.com 米贝节点分享) (8)
+      - NL荷兰(mibei77.com 米贝节点分享) (9)
+      - NL荷兰(mibei77.com 米贝节点分享) (10)
+      - NL荷兰(mibei77.com 米贝节点分享) (11)
+      - NL荷兰(mibei77.com 米贝节点分享) (12)
+      - NL荷兰(mibei77.com 米贝节点分享) (13)
+      - NL荷兰(mibei77.com 米贝节点分享) (14)
+      - NL荷兰(mibei77.com 米贝节点分享) (15)
+      - NL荷兰(mibei77.com 米贝节点分享) (16)
+      - NL荷兰(mibei77.com 米贝节点分享) (17)
+      - NL荷兰(mibei77.com 米贝节点分享) (18)
+      - NL荷兰(mibei77.com 米贝节点分享) (19)
+      - NL荷兰(mibei77.com 米贝节点分享) (20)
+      - NL荷兰(mibei77.com 米贝节点分享) (21)
+      - NL荷兰(mibei77.com 米贝节点分享) (22)
+      - NL荷兰(mibei77.com 米贝节点分享) (23)
+      - NL荷兰(mibei77.com 米贝节点分享) (24)
+      - NL荷兰(mibei77.com 米贝节点分享) (25)
+      - NL荷兰(mibei77.com 米贝节点分享) (26)
+      - RU俄罗斯(mibei77.com 米贝节点分享)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (2)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (3)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (4)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (5)
+      - SG新加坡(mibei77.com 米贝节点分享)
+      - SG新加坡(mibei77.com 米贝节点分享) (2)
+      - SG新加坡(mibei77.com 米贝节点分享) (3)
+      - TW台湾(mibei77.com 米贝节点分享)
+      - TW台湾(mibei77.com 米贝节点分享) (2)
+      - TW台湾(mibei77.com 米贝节点分享) (3)
+      - TW台湾(mibei77.com 米贝节点分享) (4)
+      - TW台湾(mibei77.com 米贝节点分享) (5)
+      - TW台湾(mibei77.com 米贝节点分享) (6)
+      - TW台湾(mibei77.com 米贝节点分享) (7)
+      - TW台湾(mibei77.com 米贝节点分享) (8)
+      - TW台湾(mibei77.com 米贝节点分享) (9)
+      - TW台湾(mibei77.com 米贝节点分享) (10)
+      - US美国(mibei77.com 米贝节点分享)
+      - US美国(mibei77.com 米贝节点分享) (2)
+      - US美国(mibei77.com 米贝节点分享) (3)
+      - US美国(mibei77.com 米贝节点分享) (4)
+      - US美国(mibei77.com 米贝节点分享) (5)
+      - US美国(mibei77.com 米贝节点分享) (6)
+      - US美国(mibei77.com 米贝节点分享) (7)
+      - US美国(mibei77.com 米贝节点分享) (8)
+      - US美国(mibei77.com 米贝节点分享) (9)
+      - US美国(mibei77.com 米贝节点分享) (10)
+      - US美国(mibei77.com 米贝节点分享) (11)
+      - US美国(mibei77.com 米贝节点分享) (12)
+      - US美国(mibei77.com 米贝节点分享) (13)
+      - US美国(mibei77.com 米贝节点分享) (14)
+      - US美国(mibei77.com 米贝节点分享) (15)
+      - US美国(mibei77.com 米贝节点分享) (16)
+      - US美国(mibei77.com 米贝节点分享) (17)
+      - US美国(mibei77.com 米贝节点分享) (18)
+      - US美国(mibei77.com 米贝节点分享) (19)
+      - US美国(mibei77.com 米贝节点分享) (20)
+      - US美国(mibei77.com 米贝节点分享) (21)
+      - US美国(mibei77.com 米贝节点分享) (22)
+      - US美国(mibei77.com 米贝节点分享) (23)
+      - US美国(mibei77.com 米贝节点分享) (24)
+      - US美国(mibei77.com 米贝节点分享) (25)
+      - US美国(mibei77.com 米贝节点分享) (26)
+      - US美国(mibei77.com 米贝节点分享) (27)
+      - US美国(mibei77.com 米贝节点分享) (28)
+      - US美国(mibei77.com 米贝节点分享) (29)
+      - US美国(mibei77.com 米贝节点分享) (30)
+      - US美国(mibei77.com 米贝节点分享) (31)
+      - US美国(mibei77.com 米贝节点分享) (32)
+      - US美国(mibei77.com 米贝节点分享) (33)
+      - US美国(mibei77.com 米贝节点分享) (34)
+      - US美国(mibei77.com 米贝节点分享) (35)
+      - US美国(mibei77.com 米贝节点分享) (36)
+      - US美国(mibei77.com 米贝节点分享) (37)
+      - US美国(mibei77.com 米贝节点分享) (38)
+      - US美国(mibei77.com 米贝节点分享) (39)
+      - US美国(mibei77.com 米贝节点分享) (40)
+      - US美国(mibei77.com 米贝节点分享) (41)
+      - US美国(mibei77.com 米贝节点分享) (42)
+      - US美国(mibei77.com 米贝节点分享) (43)
+      - US美国(mibei77.com 米贝节点分享) (44)
+      - US美国(mibei77.com 米贝节点分享) (45)
+      - US美国(mibei77.com 米贝节点分享) (46)
+      - US美国(mibei77.com 米贝节点分享) (47)
+      - US美国(mibei77.com 米贝节点分享) (48)
+  - name: Ⓜ️ 微软服务
+    type: select
+    proxies:
+      - 🎯 全球直连
+      - 🚀 节点选择
+      - 阿拉伯(mibei77.com 米贝节点分享)
+      - 阿拉伯(mibei77.com 米贝节点分享) (2)
+      - 爱尔兰(mibei77.com 米贝节点分享)
+      - 爱尔兰(mibei77.com 米贝节点分享) (2)
+      - 爱尔兰(mibei77.com 米贝节点分享) (3)
+      - 爱尔兰(mibei77.com 米贝节点分享) (4)
+      - 爱尔兰(mibei77.com 米贝节点分享) (5)
+      - 爱尔兰(mibei77.com 米贝节点分享) (6)
+      - 爱尔兰(mibei77.com 米贝节点分享) (7)
+      - 奥地利(mibei77.com 米贝节点分享)
+      - 南非(mibei77.com 米贝节点分享)
+      - 南非(mibei77.com 米贝节点分享) (2)
+      - 尼日尔(mibei77.com 米贝节点分享)
+      - 瑞典(mibei77.com 米贝节点分享)
+      - 塞浦路斯(mibei77.com 米贝节点分享)
+      - 塞浦路斯(mibei77.com 米贝节点分享) (2)
+      - 塞浦路斯(mibei77.com 米贝节点分享) (3)
+      - 西班牙(mibei77.com 米贝节点分享)
+      - 西班牙(mibei77.com 米贝节点分享) (2)
+      - 西班牙(mibei77.com 米贝节点分享) (3)
+      - 西班牙(mibei77.com 米贝节点分享) (4)
+      - 西班牙(mibei77.com 米贝节点分享) (5)
+      - 伊朗(mibei77.com 米贝节点分享)
+      - 伊朗(mibei77.com 米贝节点分享) (2)
+      - 伊朗(mibei77.com 米贝节点分享) (3)
+      - 伊朗(mibei77.com 米贝节点分享) (4)
+      - 意大利(mibei77.com 米贝节点分享)
+      - 意大利(mibei77.com 米贝节点分享) (2)
+      - 意大利(mibei77.com 米贝节点分享) (3)
+      - 意大利(mibei77.com 米贝节点分享) (4)
+      - 意大利(mibei77.com 米贝节点分享) (5)
+      - 意大利(mibei77.com 米贝节点分享) (6)
+      - 意大利(mibei77.com 米贝节点分享) (7)
+      - 意大利(mibei77.com 米贝节点分享) (8)
+      - 意大利(mibei77.com 米贝节点分享) (9)
+      - 印度尼西亚(mibei77.com 米贝节点分享)
+      - 印尼(mibei77.com 米贝节点分享)
+      - AE阿拉伯(mibei77.com 米贝节点分享)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (2)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (3)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (4)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (5)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (6)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (7)
+      - CA加拿大(mibei77.com 米贝节点分享)
+      - CA加拿大(mibei77.com 米贝节点分享) (2)
+      - CA加拿大(mibei77.com 米贝节点分享) (3)
+      - CA加拿大(mibei77.com 米贝节点分享) (4)
+      - DE德国(mibei77.com 米贝节点分享)
+      - DE德国(mibei77.com 米贝节点分享) (2)
+      - DE德国(mibei77.com 米贝节点分享) (3)
+      - DE德国(mibei77.com 米贝节点分享) (4)
+      - DE德国(mibei77.com 米贝节点分享) (5)
+      - DE德国(mibei77.com 米贝节点分享) (6)
+      - DE德国(mibei77.com 米贝节点分享) (7)
+      - DE德国(mibei77.com 米贝节点分享) (8)
+      - DE德国(mibei77.com 米贝节点分享) (9)
+      - DE德国(mibei77.com 米贝节点分享) (10)
+      - DE德国(mibei77.com 米贝节点分享) (11)
+      - F法国(mibei77.com 米贝节点分享)
+      - GB英国(mibei77.com 米贝节点分享)
+      - IE爱尔兰(mibei77.com 米贝节点分享)
+      - IN印度(mibei77.com 米贝节点分享)
+      - IN印度(mibei77.com 米贝节点分享) (2)
+      - IN印度(mibei77.com 米贝节点分享) (3)
+      - JP日本(mibei77.com 米贝节点分享)
+      - JP日本(mibei77.com 米贝节点分享) (2)
+      - NL荷兰(mibei77.com 米贝节点分享)
+      - NL荷兰(mibei77.com 米贝节点分享) (2)
+      - NL荷兰(mibei77.com 米贝节点分享) (3)
+      - NL荷兰(mibei77.com 米贝节点分享) (4)
+      - NL荷兰(mibei77.com 米贝节点分享) (5)
+      - NL荷兰(mibei77.com 米贝节点分享) (6)
+      - NL荷兰(mibei77.com 米贝节点分享) (7)
+      - NL荷兰(mibei77.com 米贝节点分享) (8)
+      - NL荷兰(mibei77.com 米贝节点分享) (9)
+      - NL荷兰(mibei77.com 米贝节点分享) (10)
+      - NL荷兰(mibei77.com 米贝节点分享) (11)
+      - NL荷兰(mibei77.com 米贝节点分享) (12)
+      - NL荷兰(mibei77.com 米贝节点分享) (13)
+      - NL荷兰(mibei77.com 米贝节点分享) (14)
+      - NL荷兰(mibei77.com 米贝节点分享) (15)
+      - NL荷兰(mibei77.com 米贝节点分享) (16)
+      - NL荷兰(mibei77.com 米贝节点分享) (17)
+      - NL荷兰(mibei77.com 米贝节点分享) (18)
+      - NL荷兰(mibei77.com 米贝节点分享) (19)
+      - NL荷兰(mibei77.com 米贝节点分享) (20)
+      - NL荷兰(mibei77.com 米贝节点分享) (21)
+      - NL荷兰(mibei77.com 米贝节点分享) (22)
+      - NL荷兰(mibei77.com 米贝节点分享) (23)
+      - NL荷兰(mibei77.com 米贝节点分享) (24)
+      - NL荷兰(mibei77.com 米贝节点分享) (25)
+      - NL荷兰(mibei77.com 米贝节点分享) (26)
+      - RU俄罗斯(mibei77.com 米贝节点分享)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (2)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (3)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (4)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (5)
+      - SG新加坡(mibei77.com 米贝节点分享)
+      - SG新加坡(mibei77.com 米贝节点分享) (2)
+      - SG新加坡(mibei77.com 米贝节点分享) (3)
+      - TW台湾(mibei77.com 米贝节点分享)
+      - TW台湾(mibei77.com 米贝节点分享) (2)
+      - TW台湾(mibei77.com 米贝节点分享) (3)
+      - TW台湾(mibei77.com 米贝节点分享) (4)
+      - TW台湾(mibei77.com 米贝节点分享) (5)
+      - TW台湾(mibei77.com 米贝节点分享) (6)
+      - TW台湾(mibei77.com 米贝节点分享) (7)
+      - TW台湾(mibei77.com 米贝节点分享) (8)
+      - TW台湾(mibei77.com 米贝节点分享) (9)
+      - TW台湾(mibei77.com 米贝节点分享) (10)
+      - US美国(mibei77.com 米贝节点分享)
+      - US美国(mibei77.com 米贝节点分享) (2)
+      - US美国(mibei77.com 米贝节点分享) (3)
+      - US美国(mibei77.com 米贝节点分享) (4)
+      - US美国(mibei77.com 米贝节点分享) (5)
+      - US美国(mibei77.com 米贝节点分享) (6)
+      - US美国(mibei77.com 米贝节点分享) (7)
+      - US美国(mibei77.com 米贝节点分享) (8)
+      - US美国(mibei77.com 米贝节点分享) (9)
+      - US美国(mibei77.com 米贝节点分享) (10)
+      - US美国(mibei77.com 米贝节点分享) (11)
+      - US美国(mibei77.com 米贝节点分享) (12)
+      - US美国(mibei77.com 米贝节点分享) (13)
+      - US美国(mibei77.com 米贝节点分享) (14)
+      - US美国(mibei77.com 米贝节点分享) (15)
+      - US美国(mibei77.com 米贝节点分享) (16)
+      - US美国(mibei77.com 米贝节点分享) (17)
+      - US美国(mibei77.com 米贝节点分享) (18)
+      - US美国(mibei77.com 米贝节点分享) (19)
+      - US美国(mibei77.com 米贝节点分享) (20)
+      - US美国(mibei77.com 米贝节点分享) (21)
+      - US美国(mibei77.com 米贝节点分享) (22)
+      - US美国(mibei77.com 米贝节点分享) (23)
+      - US美国(mibei77.com 米贝节点分享) (24)
+      - US美国(mibei77.com 米贝节点分享) (25)
+      - US美国(mibei77.com 米贝节点分享) (26)
+      - US美国(mibei77.com 米贝节点分享) (27)
+      - US美国(mibei77.com 米贝节点分享) (28)
+      - US美国(mibei77.com 米贝节点分享) (29)
+      - US美国(mibei77.com 米贝节点分享) (30)
+      - US美国(mibei77.com 米贝节点分享) (31)
+      - US美国(mibei77.com 米贝节点分享) (32)
+      - US美国(mibei77.com 米贝节点分享) (33)
+      - US美国(mibei77.com 米贝节点分享) (34)
+      - US美国(mibei77.com 米贝节点分享) (35)
+      - US美国(mibei77.com 米贝节点分享) (36)
+      - US美国(mibei77.com 米贝节点分享) (37)
+      - US美国(mibei77.com 米贝节点分享) (38)
+      - US美国(mibei77.com 米贝节点分享) (39)
+      - US美国(mibei77.com 米贝节点分享) (40)
+      - US美国(mibei77.com 米贝节点分享) (41)
+      - US美国(mibei77.com 米贝节点分享) (42)
+      - US美国(mibei77.com 米贝节点分享) (43)
+      - US美国(mibei77.com 米贝节点分享) (44)
+      - US美国(mibei77.com 米贝节点分享) (45)
+      - US美国(mibei77.com 米贝节点分享) (46)
+      - US美国(mibei77.com 米贝节点分享) (47)
+      - US美国(mibei77.com 米贝节点分享) (48)
+  - name: 🍎 苹果服务
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - 阿拉伯(mibei77.com 米贝节点分享)
+      - 阿拉伯(mibei77.com 米贝节点分享) (2)
+      - 爱尔兰(mibei77.com 米贝节点分享)
+      - 爱尔兰(mibei77.com 米贝节点分享) (2)
+      - 爱尔兰(mibei77.com 米贝节点分享) (3)
+      - 爱尔兰(mibei77.com 米贝节点分享) (4)
+      - 爱尔兰(mibei77.com 米贝节点分享) (5)
+      - 爱尔兰(mibei77.com 米贝节点分享) (6)
+      - 爱尔兰(mibei77.com 米贝节点分享) (7)
+      - 奥地利(mibei77.com 米贝节点分享)
+      - 南非(mibei77.com 米贝节点分享)
+      - 南非(mibei77.com 米贝节点分享) (2)
+      - 尼日尔(mibei77.com 米贝节点分享)
+      - 瑞典(mibei77.com 米贝节点分享)
+      - 塞浦路斯(mibei77.com 米贝节点分享)
+      - 塞浦路斯(mibei77.com 米贝节点分享) (2)
+      - 塞浦路斯(mibei77.com 米贝节点分享) (3)
+      - 西班牙(mibei77.com 米贝节点分享)
+      - 西班牙(mibei77.com 米贝节点分享) (2)
+      - 西班牙(mibei77.com 米贝节点分享) (3)
+      - 西班牙(mibei77.com 米贝节点分享) (4)
+      - 西班牙(mibei77.com 米贝节点分享) (5)
+      - 伊朗(mibei77.com 米贝节点分享)
+      - 伊朗(mibei77.com 米贝节点分享) (2)
+      - 伊朗(mibei77.com 米贝节点分享) (3)
+      - 伊朗(mibei77.com 米贝节点分享) (4)
+      - 意大利(mibei77.com 米贝节点分享)
+      - 意大利(mibei77.com 米贝节点分享) (2)
+      - 意大利(mibei77.com 米贝节点分享) (3)
+      - 意大利(mibei77.com 米贝节点分享) (4)
+      - 意大利(mibei77.com 米贝节点分享) (5)
+      - 意大利(mibei77.com 米贝节点分享) (6)
+      - 意大利(mibei77.com 米贝节点分享) (7)
+      - 意大利(mibei77.com 米贝节点分享) (8)
+      - 意大利(mibei77.com 米贝节点分享) (9)
+      - 印度尼西亚(mibei77.com 米贝节点分享)
+      - 印尼(mibei77.com 米贝节点分享)
+      - AE阿拉伯(mibei77.com 米贝节点分享)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (2)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (3)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (4)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (5)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (6)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (7)
+      - CA加拿大(mibei77.com 米贝节点分享)
+      - CA加拿大(mibei77.com 米贝节点分享) (2)
+      - CA加拿大(mibei77.com 米贝节点分享) (3)
+      - CA加拿大(mibei77.com 米贝节点分享) (4)
+      - DE德国(mibei77.com 米贝节点分享)
+      - DE德国(mibei77.com 米贝节点分享) (2)
+      - DE德国(mibei77.com 米贝节点分享) (3)
+      - DE德国(mibei77.com 米贝节点分享) (4)
+      - DE德国(mibei77.com 米贝节点分享) (5)
+      - DE德国(mibei77.com 米贝节点分享) (6)
+      - DE德国(mibei77.com 米贝节点分享) (7)
+      - DE德国(mibei77.com 米贝节点分享) (8)
+      - DE德国(mibei77.com 米贝节点分享) (9)
+      - DE德国(mibei77.com 米贝节点分享) (10)
+      - DE德国(mibei77.com 米贝节点分享) (11)
+      - F法国(mibei77.com 米贝节点分享)
+      - GB英国(mibei77.com 米贝节点分享)
+      - IE爱尔兰(mibei77.com 米贝节点分享)
+      - IN印度(mibei77.com 米贝节点分享)
+      - IN印度(mibei77.com 米贝节点分享) (2)
+      - IN印度(mibei77.com 米贝节点分享) (3)
+      - JP日本(mibei77.com 米贝节点分享)
+      - JP日本(mibei77.com 米贝节点分享) (2)
+      - NL荷兰(mibei77.com 米贝节点分享)
+      - NL荷兰(mibei77.com 米贝节点分享) (2)
+      - NL荷兰(mibei77.com 米贝节点分享) (3)
+      - NL荷兰(mibei77.com 米贝节点分享) (4)
+      - NL荷兰(mibei77.com 米贝节点分享) (5)
+      - NL荷兰(mibei77.com 米贝节点分享) (6)
+      - NL荷兰(mibei77.com 米贝节点分享) (7)
+      - NL荷兰(mibei77.com 米贝节点分享) (8)
+      - NL荷兰(mibei77.com 米贝节点分享) (9)
+      - NL荷兰(mibei77.com 米贝节点分享) (10)
+      - NL荷兰(mibei77.com 米贝节点分享) (11)
+      - NL荷兰(mibei77.com 米贝节点分享) (12)
+      - NL荷兰(mibei77.com 米贝节点分享) (13)
+      - NL荷兰(mibei77.com 米贝节点分享) (14)
+      - NL荷兰(mibei77.com 米贝节点分享) (15)
+      - NL荷兰(mibei77.com 米贝节点分享) (16)
+      - NL荷兰(mibei77.com 米贝节点分享) (17)
+      - NL荷兰(mibei77.com 米贝节点分享) (18)
+      - NL荷兰(mibei77.com 米贝节点分享) (19)
+      - NL荷兰(mibei77.com 米贝节点分享) (20)
+      - NL荷兰(mibei77.com 米贝节点分享) (21)
+      - NL荷兰(mibei77.com 米贝节点分享) (22)
+      - NL荷兰(mibei77.com 米贝节点分享) (23)
+      - NL荷兰(mibei77.com 米贝节点分享) (24)
+      - NL荷兰(mibei77.com 米贝节点分享) (25)
+      - NL荷兰(mibei77.com 米贝节点分享) (26)
+      - RU俄罗斯(mibei77.com 米贝节点分享)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (2)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (3)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (4)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (5)
+      - SG新加坡(mibei77.com 米贝节点分享)
+      - SG新加坡(mibei77.com 米贝节点分享) (2)
+      - SG新加坡(mibei77.com 米贝节点分享) (3)
+      - TW台湾(mibei77.com 米贝节点分享)
+      - TW台湾(mibei77.com 米贝节点分享) (2)
+      - TW台湾(mibei77.com 米贝节点分享) (3)
+      - TW台湾(mibei77.com 米贝节点分享) (4)
+      - TW台湾(mibei77.com 米贝节点分享) (5)
+      - TW台湾(mibei77.com 米贝节点分享) (6)
+      - TW台湾(mibei77.com 米贝节点分享) (7)
+      - TW台湾(mibei77.com 米贝节点分享) (8)
+      - TW台湾(mibei77.com 米贝节点分享) (9)
+      - TW台湾(mibei77.com 米贝节点分享) (10)
+      - US美国(mibei77.com 米贝节点分享)
+      - US美国(mibei77.com 米贝节点分享) (2)
+      - US美国(mibei77.com 米贝节点分享) (3)
+      - US美国(mibei77.com 米贝节点分享) (4)
+      - US美国(mibei77.com 米贝节点分享) (5)
+      - US美国(mibei77.com 米贝节点分享) (6)
+      - US美国(mibei77.com 米贝节点分享) (7)
+      - US美国(mibei77.com 米贝节点分享) (8)
+      - US美国(mibei77.com 米贝节点分享) (9)
+      - US美国(mibei77.com 米贝节点分享) (10)
+      - US美国(mibei77.com 米贝节点分享) (11)
+      - US美国(mibei77.com 米贝节点分享) (12)
+      - US美国(mibei77.com 米贝节点分享) (13)
+      - US美国(mibei77.com 米贝节点分享) (14)
+      - US美国(mibei77.com 米贝节点分享) (15)
+      - US美国(mibei77.com 米贝节点分享) (16)
+      - US美国(mibei77.com 米贝节点分享) (17)
+      - US美国(mibei77.com 米贝节点分享) (18)
+      - US美国(mibei77.com 米贝节点分享) (19)
+      - US美国(mibei77.com 米贝节点分享) (20)
+      - US美国(mibei77.com 米贝节点分享) (21)
+      - US美国(mibei77.com 米贝节点分享) (22)
+      - US美国(mibei77.com 米贝节点分享) (23)
+      - US美国(mibei77.com 米贝节点分享) (24)
+      - US美国(mibei77.com 米贝节点分享) (25)
+      - US美国(mibei77.com 米贝节点分享) (26)
+      - US美国(mibei77.com 米贝节点分享) (27)
+      - US美国(mibei77.com 米贝节点分享) (28)
+      - US美国(mibei77.com 米贝节点分享) (29)
+      - US美国(mibei77.com 米贝节点分享) (30)
+      - US美国(mibei77.com 米贝节点分享) (31)
+      - US美国(mibei77.com 米贝节点分享) (32)
+      - US美国(mibei77.com 米贝节点分享) (33)
+      - US美国(mibei77.com 米贝节点分享) (34)
+      - US美国(mibei77.com 米贝节点分享) (35)
+      - US美国(mibei77.com 米贝节点分享) (36)
+      - US美国(mibei77.com 米贝节点分享) (37)
+      - US美国(mibei77.com 米贝节点分享) (38)
+      - US美国(mibei77.com 米贝节点分享) (39)
+      - US美国(mibei77.com 米贝节点分享) (40)
+      - US美国(mibei77.com 米贝节点分享) (41)
+      - US美国(mibei77.com 米贝节点分享) (42)
+      - US美国(mibei77.com 米贝节点分享) (43)
+      - US美国(mibei77.com 米贝节点分享) (44)
+      - US美国(mibei77.com 米贝节点分享) (45)
+      - US美国(mibei77.com 米贝节点分享) (46)
+      - US美国(mibei77.com 米贝节点分享) (47)
+      - US美国(mibei77.com 米贝节点分享) (48)
+  - name: 🎯 全球直连
+    type: select
+    proxies:
+      - DIRECT
+      - 🚀 节点选择
+      - ♻️ 自动选择
+  - name: 🛑 全球拦截
+    type: select
+    proxies:
+      - REJECT
+      - DIRECT
+  - name: 🍃 应用净化
+    type: select
+    proxies:
+      - REJECT
+      - DIRECT
+  - name: 🐟 漏网之鱼
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - ♻️ 自动选择
+      - 阿拉伯(mibei77.com 米贝节点分享)
+      - 阿拉伯(mibei77.com 米贝节点分享) (2)
+      - 爱尔兰(mibei77.com 米贝节点分享)
+      - 爱尔兰(mibei77.com 米贝节点分享) (2)
+      - 爱尔兰(mibei77.com 米贝节点分享) (3)
+      - 爱尔兰(mibei77.com 米贝节点分享) (4)
+      - 爱尔兰(mibei77.com 米贝节点分享) (5)
+      - 爱尔兰(mibei77.com 米贝节点分享) (6)
+      - 爱尔兰(mibei77.com 米贝节点分享) (7)
+      - 奥地利(mibei77.com 米贝节点分享)
+      - 南非(mibei77.com 米贝节点分享)
+      - 南非(mibei77.com 米贝节点分享) (2)
+      - 尼日尔(mibei77.com 米贝节点分享)
+      - 瑞典(mibei77.com 米贝节点分享)
+      - 塞浦路斯(mibei77.com 米贝节点分享)
+      - 塞浦路斯(mibei77.com 米贝节点分享) (2)
+      - 塞浦路斯(mibei77.com 米贝节点分享) (3)
+      - 西班牙(mibei77.com 米贝节点分享)
+      - 西班牙(mibei77.com 米贝节点分享) (2)
+      - 西班牙(mibei77.com 米贝节点分享) (3)
+      - 西班牙(mibei77.com 米贝节点分享) (4)
+      - 西班牙(mibei77.com 米贝节点分享) (5)
+      - 伊朗(mibei77.com 米贝节点分享)
+      - 伊朗(mibei77.com 米贝节点分享) (2)
+      - 伊朗(mibei77.com 米贝节点分享) (3)
+      - 伊朗(mibei77.com 米贝节点分享) (4)
+      - 意大利(mibei77.com 米贝节点分享)
+      - 意大利(mibei77.com 米贝节点分享) (2)
+      - 意大利(mibei77.com 米贝节点分享) (3)
+      - 意大利(mibei77.com 米贝节点分享) (4)
+      - 意大利(mibei77.com 米贝节点分享) (5)
+      - 意大利(mibei77.com 米贝节点分享) (6)
+      - 意大利(mibei77.com 米贝节点分享) (7)
+      - 意大利(mibei77.com 米贝节点分享) (8)
+      - 意大利(mibei77.com 米贝节点分享) (9)
+      - 印度尼西亚(mibei77.com 米贝节点分享)
+      - 印尼(mibei77.com 米贝节点分享)
+      - AE阿拉伯(mibei77.com 米贝节点分享)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (2)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (3)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (4)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (5)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (6)
+      - AE阿拉伯(mibei77.com 米贝节点分享) (7)
+      - CA加拿大(mibei77.com 米贝节点分享)
+      - CA加拿大(mibei77.com 米贝节点分享) (2)
+      - CA加拿大(mibei77.com 米贝节点分享) (3)
+      - CA加拿大(mibei77.com 米贝节点分享) (4)
+      - DE德国(mibei77.com 米贝节点分享)
+      - DE德国(mibei77.com 米贝节点分享) (2)
+      - DE德国(mibei77.com 米贝节点分享) (3)
+      - DE德国(mibei77.com 米贝节点分享) (4)
+      - DE德国(mibei77.com 米贝节点分享) (5)
+      - DE德国(mibei77.com 米贝节点分享) (6)
+      - DE德国(mibei77.com 米贝节点分享) (7)
+      - DE德国(mibei77.com 米贝节点分享) (8)
+      - DE德国(mibei77.com 米贝节点分享) (9)
+      - DE德国(mibei77.com 米贝节点分享) (10)
+      - DE德国(mibei77.com 米贝节点分享) (11)
+      - F法国(mibei77.com 米贝节点分享)
+      - GB英国(mibei77.com 米贝节点分享)
+      - IE爱尔兰(mibei77.com 米贝节点分享)
+      - IN印度(mibei77.com 米贝节点分享)
+      - IN印度(mibei77.com 米贝节点分享) (2)
+      - IN印度(mibei77.com 米贝节点分享) (3)
+      - JP日本(mibei77.com 米贝节点分享)
+      - JP日本(mibei77.com 米贝节点分享) (2)
+      - NL荷兰(mibei77.com 米贝节点分享)
+      - NL荷兰(mibei77.com 米贝节点分享) (2)
+      - NL荷兰(mibei77.com 米贝节点分享) (3)
+      - NL荷兰(mibei77.com 米贝节点分享) (4)
+      - NL荷兰(mibei77.com 米贝节点分享) (5)
+      - NL荷兰(mibei77.com 米贝节点分享) (6)
+      - NL荷兰(mibei77.com 米贝节点分享) (7)
+      - NL荷兰(mibei77.com 米贝节点分享) (8)
+      - NL荷兰(mibei77.com 米贝节点分享) (9)
+      - NL荷兰(mibei77.com 米贝节点分享) (10)
+      - NL荷兰(mibei77.com 米贝节点分享) (11)
+      - NL荷兰(mibei77.com 米贝节点分享) (12)
+      - NL荷兰(mibei77.com 米贝节点分享) (13)
+      - NL荷兰(mibei77.com 米贝节点分享) (14)
+      - NL荷兰(mibei77.com 米贝节点分享) (15)
+      - NL荷兰(mibei77.com 米贝节点分享) (16)
+      - NL荷兰(mibei77.com 米贝节点分享) (17)
+      - NL荷兰(mibei77.com 米贝节点分享) (18)
+      - NL荷兰(mibei77.com 米贝节点分享) (19)
+      - NL荷兰(mibei77.com 米贝节点分享) (20)
+      - NL荷兰(mibei77.com 米贝节点分享) (21)
+      - NL荷兰(mibei77.com 米贝节点分享) (22)
+      - NL荷兰(mibei77.com 米贝节点分享) (23)
+      - NL荷兰(mibei77.com 米贝节点分享) (24)
+      - NL荷兰(mibei77.com 米贝节点分享) (25)
+      - NL荷兰(mibei77.com 米贝节点分享) (26)
+      - RU俄罗斯(mibei77.com 米贝节点分享)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (2)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (3)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (4)
+      - RU俄罗斯(mibei77.com 米贝节点分享) (5)
+      - SG新加坡(mibei77.com 米贝节点分享)
+      - SG新加坡(mibei77.com 米贝节点分享) (2)
+      - SG新加坡(mibei77.com 米贝节点分享) (3)
+      - TW台湾(mibei77.com 米贝节点分享)
+      - TW台湾(mibei77.com 米贝节点分享) (2)
+      - TW台湾(mibei77.com 米贝节点分享) (3)
+      - TW台湾(mibei77.com 米贝节点分享) (4)
+      - TW台湾(mibei77.com 米贝节点分享) (5)
+      - TW台湾(mibei77.com 米贝节点分享) (6)
+      - TW台湾(mibei77.com 米贝节点分享) (7)
+      - TW台湾(mibei77.com 米贝节点分享) (8)
+      - TW台湾(mibei77.com 米贝节点分享) (9)
+      - TW台湾(mibei77.com 米贝节点分享) (10)
+      - US美国(mibei77.com 米贝节点分享)
+      - US美国(mibei77.com 米贝节点分享) (2)
+      - US美国(mibei77.com 米贝节点分享) (3)
+      - US美国(mibei77.com 米贝节点分享) (4)
+      - US美国(mibei77.com 米贝节点分享) (5)
+      - US美国(mibei77.com 米贝节点分享) (6)
+      - US美国(mibei77.com 米贝节点分享) (7)
+      - US美国(mibei77.com 米贝节点分享) (8)
+      - US美国(mibei77.com 米贝节点分享) (9)
+      - US美国(mibei77.com 米贝节点分享) (10)
+      - US美国(mibei77.com 米贝节点分享) (11)
+      - US美国(mibei77.com 米贝节点分享) (12)
+      - US美国(mibei77.com 米贝节点分享) (13)
+      - US美国(mibei77.com 米贝节点分享) (14)
+      - US美国(mibei77.com 米贝节点分享) (15)
+      - US美国(mibei77.com 米贝节点分享) (16)
+      - US美国(mibei77.com 米贝节点分享) (17)
+      - US美国(mibei77.com 米贝节点分享) (18)
+      - US美国(mibei77.com 米贝节点分享) (19)
+      - US美国(mibei77.com 米贝节点分享) (20)
+      - US美国(mibei77.com 米贝节点分享) (21)
+      - US美国(mibei77.com 米贝节点分享) (22)
+      - US美国(mibei77.com 米贝节点分享) (23)
+      - US美国(mibei77.com 米贝节点分享) (24)
+      - US美国(mibei77.com 米贝节点分享) (25)
+      - US美国(mibei77.com 米贝节点分享) (26)
+      - US美国(mibei77.com 米贝节点分享) (27)
+      - US美国(mibei77.com 米贝节点分享) (28)
+      - US美国(mibei77.com 米贝节点分享) (29)
+      - US美国(mibei77.com 米贝节点分享) (30)
+      - US美国(mibei77.com 米贝节点分享) (31)
+      - US美国(mibei77.com 米贝节点分享) (32)
+      - US美国(mibei77.com 米贝节点分享) (33)
+      - US美国(mibei77.com 米贝节点分享) (34)
+      - US美国(mibei77.com 米贝节点分享) (35)
+      - US美国(mibei77.com 米贝节点分享) (36)
+      - US美国(mibei77.com 米贝节点分享) (37)
+      - US美国(mibei77.com 米贝节点分享) (38)
+      - US美国(mibei77.com 米贝节点分享) (39)
+      - US美国(mibei77.com 米贝节点分享) (40)
+      - US美国(mibei77.com 米贝节点分享) (41)
+      - US美国(mibei77.com 米贝节点分享) (42)
+      - US美国(mibei77.com 米贝节点分享) (43)
+      - US美国(mibei77.com 米贝节点分享) (44)
+      - US美国(mibei77.com 米贝节点分享) (45)
+      - US美国(mibei77.com 米贝节点分享) (46)
+      - US美国(mibei77.com 米贝节点分享) (47)
+      - US美国(mibei77.com 米贝节点分享) (48)
+rule-providers:
+  LocalAreaNetwork:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list
+    path: ./rules/LocalAreaNetwork.list
+    interval: 86400
+  BanAD:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list
+    path: ./rules/BanAD.list
+    interval: 86400
+  BanProgramAD:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list
+    path: ./rules/BanProgramAD.list
+    interval: 86400
+  GoogleCN:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/GoogleCN.list
+    path: ./rules/GoogleCN.list
+    interval: 86400
+  SteamCN:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/SteamCN.list
+    path: ./rules/SteamCN.list
+    interval: 86400
+  Microsoft:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Microsoft.list
+    path: ./rules/Microsoft.list
+    interval: 86400
+  Apple:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Apple.list
+    path: ./rules/Apple.list
+    interval: 86400
+  ProxyMedia:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list
+    path: ./rules/ProxyMedia.list
+    interval: 86400
+  Telegram:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Telegram.list
+    path: ./rules/Telegram.list
+    interval: 86400
+  ProxyLite:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyLite.list
+    path: ./rules/ProxyLite.list
+    interval: 86400
+  ChinaDomain:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list
+    path: ./rules/ChinaDomain.list
+    interval: 86400
+  ChinaCompanyIp:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaCompanyIp.list
+    path: ./rules/ChinaCompanyIp.list
+    interval: 86400
+rules:
+  - DOMAIN-SUFFIX,nodebuf.com,🚀 节点选择
+  - RULE-SET,LocalAreaNetwork,🎯 全球直连
+  - RULE-SET,BanAD,🛑 全球拦截
+  - RULE-SET,BanProgramAD,🍃 应用净化
+  - RULE-SET,GoogleCN,🎯 全球直连
+  - RULE-SET,SteamCN,🎯 全球直连
+  - RULE-SET,Microsoft,Ⓜ️ 微软服务
+  - RULE-SET,Apple,🍎 苹果服务
+  - RULE-SET,ProxyMedia,🌍 国外媒体
+  - RULE-SET,Telegram,📲 电报信息
+  - RULE-SET,ProxyLite,🚀 节点选择
+  - RULE-SET,ChinaDomain,🎯 全球直连
+  - RULE-SET,ChinaCompanyIp,🎯 全球直连
+  - GEOIP,CN,🎯 全球直连
+  - MATCH,🐟 漏网之鱼

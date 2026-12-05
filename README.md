@@ -1,4 +1,4 @@
-# 「11月28日」最高速度21.2M/S，2026年Clsah Verge每天更新免费节点订阅地址  更新时间 2026-11-28 10:01:31
+# 「12月5日」最高速度21.2M/S，2026年Clsah Verge每天更新免费节点订阅地址  更新时间 2026-12-05 10:10:01
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://clashvergerev.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://clashvergerev.github.io/uploads/2026/11/0-20261128.yaml
-- https://clashvergerev.github.io/uploads/2026/11/1-20261128.yaml
-- https://clashvergerev.github.io/uploads/2026/11/2-20261128.yaml
-- https://clashvergerev.github.io/uploads/2026/11/3-20261128.yaml
-- https://clashvergerev.github.io/uploads/2026/11/4-20261128.yaml
+- https://clashvergerev.github.io/uploads/2026/12/0-20261205.yaml
+- https://clashvergerev.github.io/uploads/2026/12/1-20261205.yaml
+- https://clashvergerev.github.io/uploads/2026/12/2-20261205.yaml
+- https://clashvergerev.github.io/uploads/2026/12/3-20261205.yaml
+- https://clashvergerev.github.io/uploads/2026/12/4-20261205.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://clashvergerev.github.io/uploads/2026/11/0-20261128.txt
-- https://clashvergerev.github.io/uploads/2026/11/1-20261128.txt
-- https://clashvergerev.github.io/uploads/2026/11/2-20261128.txt
-- https://clashvergerev.github.io/uploads/2026/11/3-20261128.txt
-- https://clashvergerev.github.io/uploads/2026/11/4-20261128.txt
+- https://clashvergerev.github.io/uploads/2026/12/0-20261205.txt
+- https://clashvergerev.github.io/uploads/2026/12/1-20261205.txt
+- https://clashvergerev.github.io/uploads/2026/12/2-20261205.txt
+- https://clashvergerev.github.io/uploads/2026/12/3-20261205.txt
+- https://clashvergerev.github.io/uploads/2026/12/4-20261205.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://clashvergerev.github.io/uploads/2026/11/20261128.json
+- https://clashvergerev.github.io/uploads/2026/12/20261205.json
 
 ## 更多Clash节点订阅 ：
 
